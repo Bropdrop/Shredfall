@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-$CSP'; style-src 'unsafe-inline'">
+<title>Shredfall — Evidence viewer</title>
+<style>$STYLE</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" hidden>
+  <symbol id="stack" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v7q0 5 8 10 8-5 8-10V5Z M8 12l3 3 5-6"/></symbol>
+  <symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.3Q12 12 12 14m0 3v0"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="fit" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><rect x="8.5" y="8.5" width="7" height="7" rx="1"/></symbol>
+  <symbol id="rotate" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+  <symbol id="label" viewBox="0 0 24 24"><path d="M3 3h9l9 9-9 9-9-9Z"/><circle cx="8" cy="8" r="1"/></symbol>
+</svg>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h13l-3 8 3 3H2Zm16 0h12v11H18l-3-4Zm-16 14h11l3 4-3 6H2Zm15 0h13v10H16l3-6Z"/></svg>
+    SHREDFALL
+  </div>
+  <span class="product">Evidence viewer</span>
+  <span id="status">Checking export…</span>
+  <button id="help" title="Help and integrity details (?)" aria-label="Help and integrity details"><svg><use href="#question"/></svg></button>
+</header>
+<div id="loading" role="status">Reading local evidence…</div>
+<main hidden>
+  <div id="scrim" hidden></div>
+  <aside id="library" aria-label="Assembly browser">
+    <div class="libTop">
+      <div class="row"><h2>Assemblies</h2><span id="qty"></span>
+        <button id="hideLib" class="compact" aria-label="Close assembly browser"><svg><use href="#close"/></svg></button>
+      </div>
+      <label class="search"><svg><use href="#find"/></svg>
+        <input id="search" type="search" placeholder="Find fragment ID" aria-label="Filter by fragment ID" autocomplete="off">
+      </label>
+    </div>
+    <nav id="groups" aria-label="Exported assemblies"></nav>
+    <div class="libBottom" id="count"></div>
+  </aside>
+  <section id="workspace" aria-label="Assembly view">
+    <div class="toolbar">
+      <button id="showLib" class="compact" title="Browse assemblies" aria-label="Browse assemblies"><svg><use href="#stack"/></svg></button>
+      <div class="title"><h1 id="title"></h1><div id="subtitle"></div></div>
+      <div class="switch">
+        <button id="front" aria-pressed="true">Front</button>
+        <button id="back" aria-pressed="false">Back</button>
+      </div>
+      <button id="ids" aria-pressed="false" title="Toggle fragment IDs (I)"><svg><use href="#label"/></svg> IDs</button>
+    </div>
+    <div id="stage">
+      <canvas id="sheet" aria-label="Estimated assembly. Click a pixel to inspect its source. Drag to pan, scroll to zoom."></canvas>
+      <div class="controls">
+        <button id="out" title="Zoom out (−)" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+        <output id="zoom"></output>
+        <button id="in" title="Zoom in (+)" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+        <span></span>
+        <button id="turn" title="Rotate view clockwise (R)" aria-label="Rotate view clockwise"><svg><use href="#rotate"/></svg></button>
+        <button id="center" title="Fit to view (0)" aria-label="Fit to view"><svg><use href="#fit"/></svg></button>
+      </div>
+      <output id="sample"></output>
+    </div>
+    <div class="legend">
+      <span><i></i>Selected</span><span><i></i>Inferred join</span>
+      <span><i></i>Unscored contact</span><span><i></i>No data</span>
+    </div>
+  </section>
+  <aside id="inspector" aria-label="Evidence details">
+    <div class="tabs">
+      <button id="tabPiece" aria-pressed="true">Fragment</button>
+      <button id="tabEdges" aria-pressed="false">Joins <span id="edgeCount"></span></button>
+    </div>
+    <div id="piece" class="panel">
+      <div class="row"><h2 id="pieceId"></h2><span id="side"></span></div>
+      <div class="rawFrame"><canvas id="raw" aria-label="Original registered fragment pixels"></canvas></div>
+      <div class="caption">Registered source · original orientation</div>
+      <div class="block">
+        <h3>Pixel origin</h3>
+        <dl>
+          <dt>Source (x, y)</dt><dd id="sourceXY"></dd>
+          <dt>Assembly (x, y)</dt><dd id="placedXY"></dd>
+          <dt>Grayscale</dt><dd id="intensity"></dd>
+        </dl>
+      </div>
+      <div class="block">
+        <h3>Placement</h3>
+        <dl>
+          <dt>Top left (x, y)</dt><dd id="origin"></dd>
+          <dt>Rotation</dt><dd id="angle"></dd>
+        </dl>
+      </div>
+      <div class="block">
+        <h3>Source SHA-256</h3>
+        <code id="sha"></code>
+      </div>
+    </div>
+    <div id="edges" class="panel" hidden>
+      <h2>Inferred joins</h2>
+      <p>Weakest score first. Heuristic scores have no probability calibration. Select a row to inspect the pair.</p>
+      <div id="pair" hidden>
+        <div class="row"><span>Inspect fragment</span><button id="endA"></button><button id="endB"></button></div>
+      </div>
+      <div class="row tableHead"><h3>Pair</h3><h3>Score</h3></div>
+      <div id="edgeList"></div>
+    </div>
+  </aside>
+</main>
+<footer>
+  <span id="labelText"></span>
+  <span id="notice">All placements are hypotheses</span>
+  <button id="integrity"><svg><use href="#shield"/></svg>Integrity details</button>
+</footer>
+<dialog>
+  <div class="row"><h2>Reading the evidence</h2><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+  <p>All joins are provisional. Green outlines show the selection. Amber lines identify suggested joins. Blue lines mark touching fragments without a proposed join. Select the Joins tab to compare their scores. Empty areas remain transparent.</p>
+  <p>Click a pixel to trace its fragment. The source view uses the registered input orientation. The ring marks the sampled position. Source hashes cover the entire input record, including masked bytes omitted here. Back view mirrors the assembly for reading. Pixel coordinates always refer to the unmirrored records and start at zero.</p>
+  <p>Drag to pan and scroll to zoom. Use <b>+ / −</b> to zoom, <b>0</b> to fit, <b>R</b> to rotate, <b>B</b> to switch sides and <b>I</b> for fragment IDs.</p>
+  <h3 id="trust">Manifest SHA-256</h3><code id="manifest"></code>
+  <p id="scope"></p>
+  <p>The exporter checked source hashes and placement consistency. The browser checks the embedded data checksum. Neither check authenticates a document. Verify the original files separately against a trusted manifest digest.</p>
+  <p>This offline copy contains both sides of the displayed fragments. Keep it under the same access controls as the source.</p>
+</dialog>
+<script type="application/json" id="payload" data-hash="$HASH">$DATA</script>
+<script>$SCRIPT</script>
+</body>
+</html>

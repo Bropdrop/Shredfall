@@ -1,0 +1,1470 @@
+{
+  "contour_sha256": "bf39bf889aeb78a95e932e7e958bac7a8a78724f146ca3d03179ba999cf5952c",
+  "script_sha256": "7bbbf04ecbc76817f21ade26e84e4e6198725ce1596dbc1abd82e83a3286649a",
+  "series": {
+    "damage-2026": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.378971,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.8948549999999999e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 35620,
+          "wall_s": 0.37938385400002517
+        },
+        "stats": {
+          "arcs": 34,
+          "candidates": 2068,
+          "joins": 34,
+          "manifest_sha256": "eafd91525524fa2d8d3379a90460c6e858dc027add3d572c32b9423514e386ae"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 34,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 66,
+            "conflicted_pages": 0,
+            "correct_joins": 34,
+            "false_joins": 0,
+            "implied_join_recall": 0.3135593220338983,
+            "join_precision": 1.0,
+            "join_recall": 0.288135593220339,
+            "joined_fragments": 52,
+            "missed_joins": 84,
+            "mixed_components": 0,
+            "pages": 8,
+            "partial_pages": 8,
+            "placement_precision": 1.0,
+            "placement_recall": 0.1310344827586207,
+            "review_components": 66,
+            "review_joins": 34,
+            "true_joins": 118,
+            "unplaced_fragments": 48
+          },
+          "manifest_sha256": "eafd91525524fa2d8d3379a90460c6e858dc027add3d572c32b9423514e386ae",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.10244999999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.122499999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26044,
+          "wall_s": 0.10281393699995078
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.2843,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.4215e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91868,
+        "wall_s": 0.28996741499997825
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.087548,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.3774e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23048,
+          "wall_s": 0.08774822599991694
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 9,
+          "compatible_pairs": 2,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 224,
+          "kernel_s": 0.0005322030000343148,
+          "manifest_sha256": "8dd0ace1f6c4882b6ae5041045405dfb4c731fd7a20f26a1b8b1e1f35f927086",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 118,
+            "mixed_components": 0,
+            "pages": 8,
+            "partial_pages": 8,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 118,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "8dd0ace1f6c4882b6ae5041045405dfb4c731fd7a20f26a1b8b1e1f35f927086",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.11752299999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.87615e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26032,
+          "wall_s": 0.11773269000002529
+        }
+      },
+      "truth": {
+        "neighbors.npy": "050ce7464e2da08803b8b0107836a0c72ba3885072f2d23edf4d6071844bcfb4",
+        "truth.npy": "a0a3f1d32a427c277c48228de3126379824fa59b5a5e3a6913374792872679d9"
+      }
+    },
+    "damage-2027": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.36033899999999996,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.8016949999999997e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 34060,
+          "wall_s": 0.3605897620000178
+        },
+        "stats": {
+          "arcs": 36,
+          "candidates": 1805,
+          "joins": 36,
+          "manifest_sha256": "81d7f07770fd5be6bdf86ea24f56e0cf5443cf29df00011274823b7d98e5e196"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 36,
+            "complete_pages": 0,
+            "component_purity": 0.97,
+            "components": 64,
+            "conflicted_pages": 2,
+            "correct_joins": 35,
+            "false_joins": 1,
+            "implied_join_recall": 0.30973451327433627,
+            "join_precision": 0.9722222222222222,
+            "join_recall": 0.30973451327433627,
+            "joined_fragments": 56,
+            "missed_joins": 78,
+            "mixed_components": 1,
+            "pages": 8,
+            "partial_pages": 6,
+            "placement_precision": 0.8636363636363636,
+            "placement_recall": 0.09777015437392796,
+            "review_components": 64,
+            "review_joins": 36,
+            "true_joins": 113,
+            "unplaced_fragments": 44
+          },
+          "manifest_sha256": "81d7f07770fd5be6bdf86ea24f56e0cf5443cf29df00011274823b7d98e5e196",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.24157099999999998,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.207855e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26036,
+          "wall_s": 0.2420155170000271
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2027,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.301349,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.5067449999999999e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91832,
+        "wall_s": 0.3034617140000364
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.127022,
+          "estimated_cpu_kwh_at_18w_per_active_core": 6.351099999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23056,
+          "wall_s": 0.12745109299999058
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 7,
+          "compatible_pairs": 0,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 230,
+          "kernel_s": 0.0005669660000648946,
+          "manifest_sha256": "1d582e4947c5265417691cb86bebc93076a93f8d0665e7139dcbd9f5226ae69c",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 113,
+            "mixed_components": 0,
+            "pages": 8,
+            "partial_pages": 8,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 113,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "1d582e4947c5265417691cb86bebc93076a93f8d0665e7139dcbd9f5226ae69c",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.114116,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.705800000000001e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26036,
+          "wall_s": 0.11506660199995622
+        }
+      },
+      "truth": {
+        "neighbors.npy": "abb3ef14d0d552608caffdebc0ef9472339de21212c927f26f270956ca000082",
+        "truth.npy": "907be44763ee7ffbc7cd36b62004fafff38e5eef16141b27aacb1f79108c14fe"
+      }
+    },
+    "damage-2028": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.364741,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.823705e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 34912,
+          "wall_s": 0.36636436899993896
+        },
+        "stats": {
+          "arcs": 47,
+          "candidates": 2041,
+          "joins": 46,
+          "manifest_sha256": "3721edfe960318d3a7f0f1bdde0625b5296a0ca66ef8437d4b05ed89203e97b4"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 46,
+            "complete_pages": 0,
+            "component_purity": 0.98,
+            "components": 54,
+            "conflicted_pages": 4,
+            "correct_joins": 44,
+            "false_joins": 2,
+            "implied_join_recall": 0.3898305084745763,
+            "join_precision": 0.9565217391304348,
+            "join_recall": 0.3728813559322034,
+            "joined_fragments": 68,
+            "missed_joins": 74,
+            "mixed_components": 2,
+            "pages": 8,
+            "partial_pages": 4,
+            "placement_precision": 0.9090909090909091,
+            "placement_recall": 0.13490725126475547,
+            "review_components": 54,
+            "review_joins": 46,
+            "true_joins": 118,
+            "unplaced_fragments": 32
+          },
+          "manifest_sha256": "3721edfe960318d3a7f0f1bdde0625b5296a0ca66ef8437d4b05ed89203e97b4",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.113537,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.67685e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26044,
+          "wall_s": 0.11610916499989798
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2028,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.29878899999999997,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.493945e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.30075719099988873
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.079765,
+          "estimated_cpu_kwh_at_18w_per_active_core": 3.98825e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23056,
+          "wall_s": 0.08001842900000611
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 16,
+          "compatible_pairs": 0,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 246,
+          "kernel_s": 0.0007209980000197902,
+          "manifest_sha256": "c0dc69762238f969a7a18d9c325a082aeeb71a6cd0822911fd927c9d415f55d8",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 118,
+            "mixed_components": 0,
+            "pages": 8,
+            "partial_pages": 8,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 118,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "c0dc69762238f969a7a18d9c325a082aeeb71a6cd0822911fd927c9d415f55d8",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.108211,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.41055e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26028,
+          "wall_s": 0.10846558699995512
+        }
+      },
+      "truth": {
+        "neighbors.npy": "82237504bdd44c28e3514dc373297c0ec72052dbac084b0a2b8dd9552ab9390a",
+        "truth.npy": "fe02ab096fddc5d6a09691cf098760df684b43d03365e0014eba51aa159dc8f6"
+      }
+    },
+    "freeform-2026": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.41959799999999997,
+          "estimated_cpu_kwh_at_18w_per_active_core": 2.09799e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 37032,
+          "wall_s": 0.41986571500001446
+        },
+        "stats": {
+          "arcs": 132,
+          "candidates": 976,
+          "joins": 132,
+          "manifest_sha256": "cf1362675e686d06e12bf227585a5002e25d5f692268e2890244be4e6a1ba1ea"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 132,
+            "complete_pages": 5,
+            "component_purity": 1.0,
+            "components": 5,
+            "conflicted_pages": 0,
+            "correct_joins": 132,
+            "false_joins": 0,
+            "implied_join_recall": 1.0,
+            "join_precision": 1.0,
+            "join_recall": 0.5972850678733032,
+            "joined_fragments": 100,
+            "missed_joins": 89,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 0,
+            "placement_precision": 1.0,
+            "placement_recall": 1.0,
+            "review_components": 5,
+            "review_joins": 132,
+            "true_joins": 221,
+            "unplaced_fragments": 0
+          },
+          "manifest_sha256": "cf1362675e686d06e12bf227585a5002e25d5f692268e2890244be4e6a1ba1ea",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.252427,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.262135e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26324,
+          "wall_s": 0.25422573900004863
+        }
+      },
+      "dataset": {
+        "cells_per_page": 20,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "generator": "freeform",
+        "generator_sha256": {
+          "freeform.py": "6560804a8895d1e16817f45cdb1b23bc540729d4cbd2e7449fada6af35944a8f",
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1"
+        },
+        "historical_source": null,
+        "ink_plates_sha256": "163ab84293b7a5da4924f104fcd46ed69607b15d329ce33ad4d12211a42139ab",
+        "missing_cells": 0,
+        "numpy": "2.3.5",
+        "occlusion": 0,
+        "page_side": 128,
+        "pages_before_loss": 5,
+        "partition": "warped Voronoi",
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 64,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": true
+      },
+      "generate": {
+        "cpu_s": 0.321787,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.608935e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 40972,
+        "wall_s": 0.32270416900007604
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.09626499999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.81325e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23596,
+          "wall_s": 0.09671359699996174
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 0,
+          "compatible_pairs": 0,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 4,
+          "kernel_s": 0.00043907300005230354,
+          "manifest_sha256": "f04da08bf1e92f7222a4bfc419de4b299d641ae8d511ee1955de7a0957285fc2",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 221,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 5,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 221,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "f04da08bf1e92f7222a4bfc419de4b299d641ae8d511ee1955de7a0957285fc2",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.11090599999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.545299999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26436,
+          "wall_s": 0.11235420099990279
+        }
+      },
+      "truth": {
+        "neighbors.npy": "c72564a8ec69aa410f9a1b037fb99c1900e72aed6fff8468867654048fc28553",
+        "truth.npy": "8135997dba692ee63eb7d06f85fa4cd1e70a2130497a2fd45ef9ba187e481983"
+      }
+    },
+    "freeform-2027": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.366879,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.834395e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 35872,
+          "wall_s": 0.36725083399994674
+        },
+        "stats": {
+          "arcs": 129,
+          "candidates": 952,
+          "joins": 128,
+          "manifest_sha256": "0d166420d02fefbf60cd7e326bcc29191aa25d4dc21f4b5990da63296c7086ec"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 128,
+            "complete_pages": 4,
+            "component_purity": 1.0,
+            "components": 6,
+            "conflicted_pages": 0,
+            "correct_joins": 128,
+            "false_joins": 0,
+            "implied_join_recall": 0.9772727272727273,
+            "join_precision": 1.0,
+            "join_recall": 0.5818181818181818,
+            "joined_fragments": 100,
+            "missed_joins": 92,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 1,
+            "placement_precision": 1.0,
+            "placement_recall": 0.9621052631578947,
+            "review_components": 6,
+            "review_joins": 128,
+            "true_joins": 220,
+            "unplaced_fragments": 0
+          },
+          "manifest_sha256": "0d166420d02fefbf60cd7e326bcc29191aa25d4dc21f4b5990da63296c7086ec",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.108012,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.4006e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26580,
+          "wall_s": 0.10862456699999257
+        }
+      },
+      "dataset": {
+        "cells_per_page": 20,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "generator": "freeform",
+        "generator_sha256": {
+          "freeform.py": "6560804a8895d1e16817f45cdb1b23bc540729d4cbd2e7449fada6af35944a8f",
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1"
+        },
+        "historical_source": null,
+        "ink_plates_sha256": "163ab84293b7a5da4924f104fcd46ed69607b15d329ce33ad4d12211a42139ab",
+        "missing_cells": 0,
+        "numpy": "2.3.5",
+        "occlusion": 0,
+        "page_side": 128,
+        "pages_before_loss": 5,
+        "partition": "warped Voronoi",
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2027,
+        "size": 64,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": true
+      },
+      "generate": {
+        "cpu_s": 0.32692099999999996,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.634605e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 40892,
+        "wall_s": 0.32724563400006446
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.108694,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.4347e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23592,
+          "wall_s": 0.10913635100007468
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 0,
+          "compatible_pairs": 0,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 4,
+          "kernel_s": 0.0004398349999519269,
+          "manifest_sha256": "7b3632131f9f2582629124815f3d9715150653da4bd15f67f144ce9f1da1dd9e",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 220,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 5,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 220,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "7b3632131f9f2582629124815f3d9715150653da4bd15f67f144ce9f1da1dd9e",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.094116,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.7058e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26580,
+          "wall_s": 0.09454178099997534
+        }
+      },
+      "truth": {
+        "neighbors.npy": "b98ae45ed9e7eb0d6dab6cca72ab64318f35547c8961d86807285c6c5fa64308",
+        "truth.npy": "ca568f8bc02a0756557877ddbe179fe575cea7096715d338a79a8272b09316d2"
+      }
+    },
+    "freeform-2028": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.367795,
+          "estimated_cpu_kwh_at_18w_per_active_core": 1.838975e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 36724,
+          "wall_s": 0.36828691800008073
+        },
+        "stats": {
+          "arcs": 137,
+          "candidates": 1004,
+          "joins": 136,
+          "manifest_sha256": "93627e0ec187664d601bbc1a1abbd2fd3f6913201cbc6383354344c22c934e24"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 136,
+            "complete_pages": 5,
+            "component_purity": 1.0,
+            "components": 5,
+            "conflicted_pages": 0,
+            "correct_joins": 136,
+            "false_joins": 0,
+            "implied_join_recall": 1.0,
+            "join_precision": 1.0,
+            "join_recall": 0.6296296296296297,
+            "joined_fragments": 100,
+            "missed_joins": 80,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 0,
+            "placement_precision": 1.0,
+            "placement_recall": 1.0,
+            "review_components": 5,
+            "review_joins": 136,
+            "true_joins": 216,
+            "unplaced_fragments": 0
+          },
+          "manifest_sha256": "93627e0ec187664d601bbc1a1abbd2fd3f6913201cbc6383354344c22c934e24",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.179305,
+          "estimated_cpu_kwh_at_18w_per_active_core": 8.96525e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26400,
+          "wall_s": 0.18603452900003958
+        }
+      },
+      "dataset": {
+        "cells_per_page": 20,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "generator": "freeform",
+        "generator_sha256": {
+          "freeform.py": "6560804a8895d1e16817f45cdb1b23bc540729d4cbd2e7449fada6af35944a8f",
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1"
+        },
+        "historical_source": null,
+        "ink_plates_sha256": "163ab84293b7a5da4924f104fcd46ed69607b15d329ce33ad4d12211a42139ab",
+        "missing_cells": 0,
+        "numpy": "2.3.5",
+        "occlusion": 0,
+        "page_side": 128,
+        "pages_before_loss": 5,
+        "partition": "warped Voronoi",
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2028,
+        "size": 64,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": true
+      },
+      "generate": {
+        "cpu_s": 0.331901,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.659505e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 40456,
+        "wall_s": 0.33225713500007714
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.090718,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.5359e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23596,
+          "wall_s": 0.09094496500006244
+        },
+        "stats": {
+          "accepted": 0,
+          "capacity_rejections": 0,
+          "comparisons": 0,
+          "compatible_pairs": 0,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 5,
+          "kernel_s": 0.0004434600000422506,
+          "manifest_sha256": "58ac6edda297064415ad99d01d4d07192cc1df9cafc98399a7d788aeea4451bf",
+          "overlap_rejections": 0,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 0
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 0,
+            "complete_pages": 0,
+            "component_purity": 1.0,
+            "components": 100,
+            "conflicted_pages": 0,
+            "correct_joins": 0,
+            "false_joins": 0,
+            "implied_join_recall": 0.0,
+            "join_precision": null,
+            "join_recall": 0.0,
+            "joined_fragments": 0,
+            "missed_joins": 216,
+            "mixed_components": 0,
+            "pages": 5,
+            "partial_pages": 5,
+            "placement_precision": null,
+            "placement_recall": 0.0,
+            "review_components": 100,
+            "review_joins": 0,
+            "true_joins": 216,
+            "unplaced_fragments": 100
+          },
+          "manifest_sha256": "58ac6edda297064415ad99d01d4d07192cc1df9cafc98399a7d788aeea4451bf",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.117877,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.893849999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26584,
+          "wall_s": 0.11810291500000858
+        }
+      },
+      "truth": {
+        "neighbors.npy": "b941c3b0b0ecca0053efee7cddc40292be917974670dd0b057af941e690e5771",
+        "truth.npy": "d2acdd754a66acf5f21d9e6227f9592dac840a34d199ff62b8e165f067605f2d"
+      }
+    },
+    "repeated-2026": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.818998,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.09499e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 37800,
+          "wall_s": 0.8223066680000102
+        },
+        "stats": {
+          "arcs": 244,
+          "candidates": 2656,
+          "joins": 132,
+          "manifest_sha256": "50b8f156e28702ecf638fe0c9554cd460d798c78ae865efc4aef5f3649369f7b"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": true,
+          "grade": {
+            "accepted_joins": 132,
+            "complete_pages": 6,
+            "component_purity": 1.0,
+            "components": 8,
+            "conflicted_pages": 0,
+            "correct_joins": 132,
+            "false_joins": 0,
+            "implied_join_recall": 1.0,
+            "join_precision": 1.0,
+            "join_recall": 1.0,
+            "joined_fragments": 99,
+            "missed_joins": 0,
+            "mixed_components": 0,
+            "pages": 7,
+            "partial_pages": 1,
+            "placement_precision": 1.0,
+            "placement_recall": 0.9804804804804805,
+            "review_components": 8,
+            "review_joins": 132,
+            "true_joins": 132,
+            "unplaced_fragments": 1
+          },
+          "manifest_sha256": "50b8f156e28702ecf638fe0c9554cd460d798c78ae865efc4aef5f3649369f7b",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.111829,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.59145e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26036,
+          "wall_s": 0.11214914599997883
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.237837,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.189185e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91832,
+        "wall_s": 0.23978071500005171
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.076288,
+          "estimated_cpu_kwh_at_18w_per_active_core": 3.8144e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23052,
+          "wall_s": 0.07658638899999914
+        },
+        "stats": {
+          "accepted": 116,
+          "capacity_rejections": 0,
+          "comparisons": 242,
+          "compatible_pairs": 242,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 299,
+          "kernel_s": 0.0008354110000254877,
+          "manifest_sha256": "212899f9704a9c9a228a49dde57ca7c12eea5bf0d0adb71f9c9fc9f94a1a2370",
+          "overlap_rejections": 2,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 118
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": true,
+          "grade": {
+            "accepted_joins": 116,
+            "complete_pages": 4,
+            "component_purity": 0.99,
+            "components": 13,
+            "conflicted_pages": 2,
+            "correct_joins": 115,
+            "false_joins": 1,
+            "implied_join_recall": 0.9242424242424242,
+            "join_precision": 0.9913793103448276,
+            "join_recall": 0.8712121212121212,
+            "joined_fragments": 95,
+            "missed_joins": 17,
+            "mixed_components": 1,
+            "pages": 7,
+            "partial_pages": 1,
+            "placement_precision": 0.9964973730297724,
+            "placement_recall": 0.8543543543543544,
+            "review_components": 13,
+            "review_joins": 116,
+            "true_joins": 132,
+            "unplaced_fragments": 5
+          },
+          "manifest_sha256": "212899f9704a9c9a228a49dde57ca7c12eea5bf0d0adb71f9c9fc9f94a1a2370",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.09444,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.7219999999999995e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26048,
+          "wall_s": 0.09478809299992008
+        }
+      },
+      "truth": {
+        "neighbors.npy": "cbe2801223fd3c0dbb2d1e2978b30ae033af1067a8842cbe4f61e926ea4dc7a4",
+        "truth.npy": "2c3224cf0158300160414d1249adf383a3d31534a876ea02bb385a671c30a78b"
+      }
+    },
+    "repeated-2027": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.7790819999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 3.89541e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 38092,
+          "wall_s": 0.7794749600000159
+        },
+        "stats": {
+          "arcs": 235,
+          "candidates": 2990,
+          "joins": 135,
+          "manifest_sha256": "b142640c194687d65e9dc9f095e09d40ea4c5613e91785ed467a1598e4a47bf3"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": false,
+          "grade": {
+            "accepted_joins": 135,
+            "complete_pages": 4,
+            "component_purity": 0.95,
+            "components": 9,
+            "conflicted_pages": 2,
+            "correct_joins": 129,
+            "false_joins": 6,
+            "implied_join_recall": 0.948905109489051,
+            "join_precision": 0.9555555555555556,
+            "join_recall": 0.9416058394160584,
+            "joined_fragments": 98,
+            "missed_joins": 8,
+            "mixed_components": 2,
+            "pages": 7,
+            "partial_pages": 1,
+            "placement_precision": 0.9177018633540373,
+            "placement_recall": 0.8807749627421758,
+            "review_components": 9,
+            "review_joins": 135,
+            "true_joins": 137,
+            "unplaced_fragments": 2
+          },
+          "manifest_sha256": "b142640c194687d65e9dc9f095e09d40ea4c5613e91785ed467a1598e4a47bf3",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.089366,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.4683000000000004e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26040,
+          "wall_s": 0.08968280700003106
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2027,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.28635299999999997,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.4317649999999999e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.28842556799997965
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.110965,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.548249999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23056,
+          "wall_s": 0.11158888899990416
+        },
+        "stats": {
+          "accepted": 111,
+          "capacity_rejections": 0,
+          "comparisons": 253,
+          "compatible_pairs": 253,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 306,
+          "kernel_s": 0.000742931999980101,
+          "manifest_sha256": "cb9f3e8cfca46e682961ada96ca791fb0ac59bfe8634b9654546a4715242dc3e",
+          "overlap_rejections": 1,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 112
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": true,
+          "grade": {
+            "accepted_joins": 111,
+            "complete_pages": 2,
+            "component_purity": 0.99,
+            "components": 16,
+            "conflicted_pages": 2,
+            "correct_joins": 110,
+            "false_joins": 1,
+            "implied_join_recall": 0.8905109489051095,
+            "join_precision": 0.990990990990991,
+            "join_recall": 0.8029197080291971,
+            "joined_fragments": 92,
+            "missed_joins": 27,
+            "mixed_components": 1,
+            "pages": 7,
+            "partial_pages": 3,
+            "placement_precision": 0.998165137614679,
+            "placement_recall": 0.8107302533532041,
+            "review_components": 16,
+            "review_joins": 111,
+            "true_joins": 137,
+            "unplaced_fragments": 8
+          },
+          "manifest_sha256": "cb9f3e8cfca46e682961ada96ca791fb0ac59bfe8634b9654546a4715242dc3e",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.11545399999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 5.7727e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26040,
+          "wall_s": 0.11584669700005179
+        }
+      },
+      "truth": {
+        "neighbors.npy": "fe5a891b41f45eb603482163cf5060dca18c2fca09299944063073a2a6515112",
+        "truth.npy": "1fe8ae41895cdb60a79be9ec91e78625ae4cc98e0a5fde168323734de304dedf"
+      }
+    },
+    "repeated-2028": {
+      "contour": {
+        "solve": {
+          "cpu_s": 0.760199,
+          "estimated_cpu_kwh_at_18w_per_active_core": 3.8009949999999998e-06,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 38520,
+          "wall_s": 0.760567315000003
+        },
+        "stats": {
+          "arcs": 245,
+          "candidates": 2868,
+          "joins": 139,
+          "manifest_sha256": "82f2433c4c065f0ea98d9bc81be111298e761ffa1a01a85e5d48321922c304e1"
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": true,
+          "grade": {
+            "accepted_joins": 139,
+            "complete_pages": 7,
+            "component_purity": 1.0,
+            "components": 7,
+            "conflicted_pages": 0,
+            "correct_joins": 139,
+            "false_joins": 0,
+            "implied_join_recall": 1.0,
+            "join_precision": 1.0,
+            "join_recall": 1.0,
+            "joined_fragments": 100,
+            "missed_joins": 0,
+            "mixed_components": 0,
+            "pages": 7,
+            "partial_pages": 0,
+            "placement_precision": 1.0,
+            "placement_recall": 1.0,
+            "review_components": 7,
+            "review_joins": 139,
+            "true_joins": 139,
+            "unplaced_fragments": 0
+          },
+          "manifest_sha256": "82f2433c4c065f0ea98d9bc81be111298e761ffa1a01a85e5d48321922c304e1",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.09293399999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.6466999999999994e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26040,
+          "wall_s": 0.09330990000000838
+        }
+      },
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2028,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generate": {
+        "cpu_s": 0.230674,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.15337e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.23377018400003635
+      },
+      "solve": {
+        "solve": {
+          "cpu_s": 0.12078299999999999,
+          "estimated_cpu_kwh_at_18w_per_active_core": 6.039149999999999e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 23048,
+          "wall_s": 0.12216538500001661
+        },
+        "stats": {
+          "accepted": 131,
+          "capacity_rejections": 0,
+          "comparisons": 249,
+          "compatible_pairs": 249,
+          "cycle_conflicts": 0,
+          "fragments": 100,
+          "indexed_sides": 306,
+          "kernel_s": 0.0010279020000325545,
+          "manifest_sha256": "7f4617f641519693f61bc9f23fbee4dd3d1262fa38bbc481f76c5c869422a578",
+          "overlap_rejections": 1,
+          "saturated_buckets": 0,
+          "saturated_sides": 0,
+          "sparse_arcs": 132
+        },
+        "verification": {
+          "fragments": 100,
+          "gate_passed": true,
+          "grade": {
+            "accepted_joins": 131,
+            "complete_pages": 7,
+            "component_purity": 1.0,
+            "components": 7,
+            "conflicted_pages": 0,
+            "correct_joins": 131,
+            "false_joins": 0,
+            "implied_join_recall": 1.0,
+            "join_precision": 1.0,
+            "join_recall": 0.9424460431654677,
+            "joined_fragments": 100,
+            "missed_joins": 8,
+            "mixed_components": 0,
+            "pages": 7,
+            "partial_pages": 0,
+            "placement_precision": 1.0,
+            "placement_recall": 1.0,
+            "review_components": 7,
+            "review_joins": 131,
+            "true_joins": 139,
+            "unplaced_fragments": 0
+          },
+          "manifest_sha256": "7f4617f641519693f61bc9f23fbee4dd3d1262fa38bbc481f76c5c869422a578",
+          "pinned": true,
+          "verified": true
+        },
+        "verify": {
+          "cpu_s": 0.093091,
+          "estimated_cpu_kwh_at_18w_per_active_core": 4.65455e-07,
+          "measured_host_package_j": null,
+          "peak_rss_kib": 26036,
+          "wall_s": 0.09351069399997414
+        }
+      },
+      "truth": {
+        "neighbors.npy": "93228876fcf2a5ac99af7b10acd1a561a3042540ffe8327a9be088081ac6564b",
+        "truth.npy": "fa440237356a35444cd02a0055f5a31569603d6a14aae6df91f26162d1624726"
+      }
+    }
+  }
+}

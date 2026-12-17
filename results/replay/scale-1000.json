@@ -1,0 +1,166 @@
+{
+  "archivist_seconds_measured": null,
+  "code": {
+    "Makefile": "318f40bbbd49f4f55b382eb6bfa55ee72774dc153572615135c5801bcbb58483",
+    "benchmark.py": "9c27a475ac6abf6f8826ad394b34e34bfdac3da8cd6c6f4b387afb732c9a99e2",
+    "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+    "match.cpp": "e9d18c0442f25473dfbe3115d4a1cf92d62743ca306f238d61946a07a27b0939",
+    "requirements.txt": "172e9ac1e2fee27cbad9a1ac0d62b903960e8c86e287f1c8f9851def49c70afd",
+    "solve.py": "57505feb62f91cb2329c1d5f8512ab1b67790e93bedecae65abbd66f97d1f18c",
+    "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c",
+    "verify.py": "89853bee042bf61b4333714f27d88571e064d1431c420ea154e0ccd178016b76",
+    "verify_geometry.cpp": "5c87b6bdc09355122da4b4821e7ae6283d23727185ea32b023e5e8f22f8e7587"
+  },
+  "count": 1000,
+  "dataset": {
+    "cells_per_page": 16,
+    "channels": [
+      "observed mask",
+      "recto",
+      "registered verso"
+    ],
+    "count": 1000,
+    "discoloration": 8,
+    "generator_sha256": {
+      "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+      "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+    },
+    "historical_source": {
+      "crop_xyxy": [
+        260,
+        460,
+        2860,
+        3060
+      ],
+      "name": "United States Constitution, page 1 (1787), US National Archives",
+      "path": "data/constitution.jpg",
+      "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+      "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+    },
+    "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+    "missing": 0.07,
+    "missing_cells": 72,
+    "numpy": "2.3.5",
+    "occlusion": 0.04,
+    "pages_before_loss": 67,
+    "pillow": "13.0.0",
+    "repeat_cuts": false,
+    "schema": "shredfall-surrogate-v1",
+    "seed": 1702,
+    "size": 48,
+    "stress": false,
+    "surrogate": true,
+    "synthetic_only": false
+  },
+  "environment": {
+    "architecture": "x86_64",
+    "binaries": {
+      "_geometry.so": "4485c9f4117db785410e646b217f97374f460dfc4d2ba13018caabe7a7187a49",
+      "_match.so": "2d7ed3e524e60cde69a799508e6bc3ad731e58d429d1403193e54df0faaa5329",
+      "_synthesize.so": "809ca87e59a5d96e98049d866817e60ec968e43f43dfac5aed7e47d05e08351a"
+    },
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "python": "3.12.14",
+    "system": "Linux"
+  },
+  "manifest": {
+    "convention": "rotate padded source CCW by r quarter turns, then translate by (x,y)",
+    "inputs": {
+      "dataset.json": "060343b70715183492c5ca1149487d7febaa7862774acaf370757ee5e5c3e50f",
+      "hashes.npy": "2729d8e679ded2910b6a6c488240a177abeb0ebcfb18bfce1345da89f374f190",
+      "source.npy": "233747404407f3cdf16ac797eebea946a1d7b21b2f2bc2aaa068028cf3f6f27f"
+    },
+    "matcher": {
+      "match.cpp": "e9d18c0442f25473dfbe3115d4a1cf92d62743ca306f238d61946a07a27b0939",
+      "solve.py": "57505feb62f91cb2329c1d5f8512ab1b67790e93bedecae65abbd66f97d1f18c"
+    },
+    "outputs": {
+      "joins.npy": "bb0110b444208c994ee775df5b0d926e1bc4956a2714ca49c30eb37c7aef69fa",
+      "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+    },
+    "parameters": {
+      "budget": 2,
+      "dense": false,
+      "mode": "fused",
+      "pairs_only": false
+    },
+    "schema": "shredfall/1",
+    "score": "heuristic similarity in millionths, uncalibrated",
+    "status": "proposal requiring review"
+  },
+  "manual_edits": 0,
+  "previous_report_sha256": "a13dbeb046ec9a3ab0d74ca9d69571634ae65466bf037cfb93d4f9693ec00c1e",
+  "solver": {
+    "accepted": 1375,
+    "capacity_rejections": 0,
+    "comparisons": 1379,
+    "compatible_pairs": 1375,
+    "cycle_conflicts": 0,
+    "fragments": 1000,
+    "indexed_sides": 3013,
+    "kernel_s": 0.008764710999912495,
+    "manifest_sha256": "dbd0e19f9df8adbd40277f31abcccf78876e1b5ec7ddc40b3d866878e38d04df",
+    "overlap_rejections": 0,
+    "saturated_buckets": 0,
+    "saturated_sides": 0,
+    "sparse_arcs": 1375
+  },
+  "stages": {
+    "generate": {
+      "cpu_s": 0.44669099999999995,
+      "estimated_cpu_kwh_at_18w_per_active_core": 2.2334549999999997e-06,
+      "measured_host_package_j": null,
+      "peak_rss_kib": 91824,
+      "wall_s": 0.45307558599995446
+    },
+    "solve": {
+      "cpu_s": 0.14679899999999999,
+      "estimated_cpu_kwh_at_18w_per_active_core": 7.339949999999998e-07,
+      "measured_host_package_j": null,
+      "peak_rss_kib": 30120,
+      "wall_s": 0.14742881999995916
+    },
+    "verify": {
+      "cpu_s": 0.152999,
+      "estimated_cpu_kwh_at_18w_per_active_core": 7.64995e-07,
+      "measured_host_package_j": null,
+      "peak_rss_kib": 32156,
+      "wall_s": 0.15335912600005486
+    }
+  },
+  "truth": {
+    "neighbors.npy": "a4cdc213b9da50afe8005bafd755daf7aeea87add48e16f0c9fcc3f41e53e179",
+    "truth.npy": "3642920909ed2b1278e258e13d916e23c65118e5a693a94ff9757f3ffa6b973d"
+  },
+  "verification": {
+    "fragments": 1000,
+    "gate_passed": true,
+    "grade": {
+      "accepted_joins": 1375,
+      "complete_pages": 67,
+      "component_purity": 1.0,
+      "components": 67,
+      "conflicted_pages": 0,
+      "correct_joins": 1375,
+      "false_joins": 0,
+      "implied_join_recall": 1.0,
+      "join_precision": 1.0,
+      "join_recall": 0.9793447293447294,
+      "joined_fragments": 1000,
+      "missed_joins": 29,
+      "mixed_components": 0,
+      "pages": 67,
+      "partial_pages": 0,
+      "placement_precision": 1.0,
+      "placement_recall": 1.0,
+      "review_components": 67,
+      "review_joins": 1375,
+      "true_joins": 1404,
+      "unplaced_fragments": 0
+    },
+    "manifest_sha256": "dbd0e19f9df8adbd40277f31abcccf78876e1b5ec7ddc40b3d866878e38d04df",
+    "pinned": true,
+    "verified": true
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "source_sha256": {
+    "hg1.jpg": "7d7df953520743b9369fdc1c3f4bae2bbe4bd44984a59ba46597fe1bd2e608b4",
+    "hg3.jpg": "51e295d0a5e3f26ece6233b4914de3721e0dee26e5f6ab45dfe9c49264f439a3"
+  },
+  "gap_pixel_counts": [
+    27204,
+    24426
+  ],
+  "no_mirror": {
+    "back_to_front_xy": [
+      [
+        1.0006454,
+        0.0127225,
+        -460.893546
+      ],
+      [
+        -0.0127225,
+        1.0006454,
+        8.2515905
+      ]
+    ],
+    "outline_median_px": 5.225,
+    "outline_p90_px": 21.754,
+    "gap_support_centered": {
+      "within_2px": 0.2343,
+      "within_5px": 0.3649,
+      "within_10px": 0.4795
+    },
+    "gap_support_fitted": {
+      "within_2px": 0.2144,
+      "within_5px": 0.3382,
+      "within_10px": 0.4697
+    }
+  },
+  "flip_x": {
+    "back_to_front_xy": [
+      [
+        -0.9994395,
+        0.0037728,
+        2490.5072106
+      ],
+      [
+        0.0037728,
+        0.9994395,
+        -14.9989068
+      ]
+    ],
+    "outline_median_px": 0.678,
+    "outline_p90_px": 1.545,
+    "gap_support_centered": {
+      "within_2px": 0.8667,
+      "within_5px": 0.9379,
+      "within_10px": 0.949
+    },
+    "gap_support_fitted": {
+      "within_2px": 0.9236,
+      "within_5px": 0.9386,
+      "within_10px": 0.9497
+    }
+  },
+  "flip_y": {
+    "back_to_front_xy": [
+      [
+        1.0002813,
+        -0.0039107,
+        -446.1960436
+      ],
+      [
+        -0.0039107,
+        -1.0002813,
+        1401.9277204
+      ]
+    ],
+    "outline_median_px": 4.828,
+    "outline_p90_px": 22.393,
+    "gap_support_centered": {
+      "within_2px": 0.033,
+      "within_5px": 0.0457,
+      "within_10px": 0.0659
+    },
+    "gap_support_fitted": {
+      "within_2px": 0.0349,
+      "within_5px": 0.0486,
+      "within_10px": 0.0705
+    }
+  },
+  "half_turn": {
+    "back_to_front_xy": [
+      [
+        -1.000448,
+        -0.0126971,
+        2505.6179163
+      ],
+      [
+        0.0126971,
+        -1.000448,
+        1377.6956241
+      ]
+    ],
+    "outline_median_px": 5.828,
+    "outline_p90_px": 20.263,
+    "gap_support_centered": {
+      "within_2px": 0.0277,
+      "within_5px": 0.049,
+      "within_10px": 0.0789
+    },
+    "gap_support_fitted": {
+      "within_2px": 0.0335,
+      "within_5px": 0.0597,
+      "within_10px": 0.1026
+    }
+  }
+}

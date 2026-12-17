@@ -1,0 +1,151 @@
+:root {
+  --ink: #1b302f;
+  --dim: #60716f;
+  --line: #dce2de;
+  --accent: #076759;
+  --selection: #00ac99;
+  --join: #bd6114;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font: 14px/1.45 "Segoe UI", "Open Sans", Arial, sans-serif;
+  color: var(--ink);
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+body {margin: 0; height: 100vh; height: 100dvh; display: grid; grid-template-rows: 64px 1fr 40px; overflow: hidden}
+h1,h2,h3,p,dl,dd {margin: 0}
+h1,h2 {font-weight: 650; font-size: 18px; letter-spacing: -.45px}
+h3 {font-size: 11px; text-transform: uppercase; color: var(--dim); letter-spacing: 1.1px}
+button,input {border: 0; background: none; color: inherit; font: inherit; min-width: 0}
+button {display: inline-flex; align-items: center; justify-content: center; padding: 7px; border-radius: 6px; cursor: pointer; gap: 6px}
+button:hover {background: #eef3f0}
+button:focus-visible {outline: 2px solid #22ad97; outline-offset: -2px}
+svg {width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0}
+header,footer,.row,.toolbar,.switch,.brand,.search,.tabs,.controls,.legend,.legend span {display: flex; align-items: center}
+header {color: #edf6f1; background: #142c2d; padding: 0 24px; gap: 20px}
+header button:hover {background: #254344}
+.brand {gap: 11px; letter-spacing: 2.4px; font-size: 16px; font-weight: 700}
+.brand svg {width: 31px; height: 31px; stroke: none; fill: #9ce0c9}
+.product {font-size: 15px; color: #bfd1ca; border-left: 1px solid #47605d; padding-left: 20px}
+#status {margin-left: auto; color: #c7d6d0; font-size: 12px; display: flex; align-items: center; gap: 8px}
+#status::before {content: ""; width: 7px; height: 7px; border-radius: 50%; background: #95e4c3}
+#loading {margin: auto; text-align: center; max-width: 40em; padding: 20px}
+main {display: grid; grid-template-columns: 234px 1fr 292px; min-height: 0}
+main > * {min-width: 0; min-height: 0}
+aside {display: flex; flex-direction: column; background: #fff}
+#library {border-right: 1px solid var(--line)}
+.libTop {padding: 21px 17px 13px}
+.row {gap: 8px}
+#qty,#edgeCount {background: #eef1ef; color: var(--dim); font: 12px var(--mono); border-radius: 5px; padding: 3px 6px}
+.search {padding: 8px 10px; margin-top: 16px; gap: 8px; border: 1px solid var(--line); border-radius: 7px; color: var(--dim); font-size: 13px}
+.search svg {width: 16px; height: 16px}
+.search input {outline: none; width: 100%; padding: 0}
+.search:focus-within {border-color: var(--accent)}
+#groups {overflow-y: auto; flex: 1; padding: 0 10px 12px}
+#groups button {padding: 11px 10px; width: 100%; justify-content: start; gap: 12px; text-align: left; border: 1px solid transparent; margin-bottom: 3px}
+#groups button[aria-pressed=true] {background: #e5f3ed; border-color: #afd4c8; color: #07574b}
+#groups canvas {width: 45px; height: 51px; background: #cdd6d1; border-radius: 3px}
+#groups strong {display: block; font-size: 14px; font-weight: 600}
+#groups small,.libBottom,#subtitle,.caption {color: var(--dim); font-size: 12px}
+#groups p {text-align: center; padding: 20px 4px; color: var(--dim); font-size: 13px}
+.libBottom {padding: 13px 18px; border-top: 1px solid var(--line)}
+#workspace {display: grid; grid-template-rows: auto minmax(0,1fr) auto}
+.toolbar {padding: 14px 20px; gap: 12px; border-bottom: 1px solid var(--line); background: #fbfcfb}
+.title {margin-right: auto}
+.switch {background: #e8edeb; border-radius: 8px; padding: 3px}
+.switch button,#ids {font-size: 13px; padding: 6px 14px; color: var(--dim); font-weight: 600}
+.switch button[aria-pressed=true] {background: white; color: var(--ink); box-shadow: 0 1px 3px #172f281f}
+#ids {border: 1px solid #ced8d4; padding: 8px 12px; color: var(--ink)}
+#ids[aria-pressed=true] {color: white; background: var(--accent); border-color: var(--accent)}
+#ids svg {width: 16px; height: 16px}
+#stage {position: relative; overflow: hidden; background: radial-gradient(circle, #c1cbc5 .75px, transparent .9px) center/14px 14px, #e1e7e4}
+#sheet {position: absolute; width: 100%; height: 100%; top: 0; left: 0; touch-action: none; cursor: crosshair}
+#sheet:active {cursor: grabbing}
+.controls {position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); padding: 4px; gap: 2px; background: #fff; border-radius: 10px; border: 1px solid #cfd8d3; box-shadow: 0 2px 7px #1f352e12}
+.controls span {width: 1px; height: 20px; background: var(--line); margin: 0 4px}
+#zoom {font: 13px var(--mono); text-align: center; width: 53px}
+#sample {position: absolute; bottom: 71px; left: 50%; transform: translateX(-50%); border-radius: 5px; padding: 5px 9px; background: #142c2ded; color: white; font: 12px var(--mono); white-space: nowrap; pointer-events: none}
+#sample:empty {display: none}
+.legend {justify-content: center; padding: 14px 10px; gap: clamp(10px,1.5vw,24px); flex-wrap: wrap; color: #425753; background: #fbfcfb; border-top: 1px solid var(--line); font-size: 12px}
+.legend span {gap: 7px}
+.legend i {width: 16px; border-top: 2px solid var(--selection)}
+.legend span:nth-child(2) i {border-color: var(--join)}
+.legend span:nth-child(3) i {border-top: 2px solid #3152a3}
+.legend span:last-child i,.rawFrame {background: radial-gradient(circle,#bdc8c2 .75px,transparent .9px) center/10px 10px, #e1e7e4}
+.legend span:last-child i {height: 13px; border: 1px solid #c1ccc5; background-size: 5px 5px; border-radius: 2px}
+#inspector {border-left: 1px solid var(--line)}
+.tabs {border-bottom: 1px solid var(--line); padding: 0 16px}
+.tabs button {flex: 1; font-weight: 600; height: 56px; border-radius: 0; border-bottom: 2px solid transparent; color: var(--dim)}
+.tabs button[aria-pressed=true] {color: var(--accent); border-color: var(--accent)}
+.panel {flex: 1; padding: 19px 20px 24px; overflow-y: auto}
+#piece .row,.tableHead {justify-content: space-between}
+#side {color: #3d5b54; font-size: 12px}
+.rawFrame {display: grid; place-content: center; margin: 13px 0 6px; border-radius: 7px; padding: 12px}
+#raw {height: clamp(92px,15vh,138px); image-rendering: pixelated}
+.caption {font-size: 11px; text-align: center}
+.block {border-top: 1px solid var(--line); padding-top: 15px; margin-top: 17px}
+dl {display: grid; grid-template-columns: 1fr auto; gap: 7px; margin-top: 10px; align-items: center}
+dt,#pair {color: var(--dim); font-size: 13px}
+dd,code {font: 13px var(--mono); text-align: right}
+code {display: block; overflow-wrap: anywhere; text-align: left; line-height: 1.55; font-size: 12px; user-select: all; margin-top: 8px}
+#edges p,dialog p {font-size: 13px; color: var(--dim); margin: 10px 0 17px}
+#pair {position: sticky; top: -19px; background: white; padding: 10px 0}
+#pair button {color: white; background: var(--accent); font: 13px var(--mono); padding: 6px 8px}
+#pair span {margin-right: auto}
+.tableHead {padding: 10px 5px}
+#edgeList button {width: 100%; font: 13px var(--mono); padding: 11px 6px; border-top: 1px solid var(--line); justify-content: space-between; border-radius: 0}
+#edgeList button[aria-pressed=true] {background: #d6efe5; color: #005349}
+#edgeList span {color: #964500}
+footer {border-top: 1px solid #d7e0da; padding: 0 20px; font-size: 12px; gap: 14px; color: var(--dim); background: #f9faf8}
+#labelText {color: #82500e; font-weight: 600}
+#labelText::before {content: ""; display: inline-block; margin-right: 8px; width: 7px; height: 7px; border-radius: 50%; background: #d99032}
+#integrity {margin-left: auto; color: var(--accent); padding: 5px}
+#integrity svg {width: 16px}
+dialog {border: none; padding: 25px; width: min(440px,94vw); color: inherit; border-radius: 12px}
+dialog::backdrop {background: #001b1ba8}
+dialog .row {justify-content: space-between}
+.compact,#scrim {display: none}
+@media(max-width:1030px) {
+  main {grid-template-columns: 1fr 275px}
+  .compact {display: inline-flex}
+  #library {display: none; position: fixed; left: 0; top: 0; bottom: 0; width: 260px; z-index: 2}
+  #library.open {display: flex}
+  #scrim {display: block; position: fixed; inset: 0; background: #001b1b88; z-index: 1}
+  #hideLib {margin-left: auto}
+  .toolbar {padding: 12px; gap: 8px}
+}
+@media(max-width:740px) {
+  body {grid-template-rows: 53px minmax(0,1fr) 38px}
+  main {grid-template-columns: 1fr; grid-template-rows: 62% 38%}
+  #inspector {border-top: 1px solid var(--line); border-left: none}
+  header,footer {padding: 0 12px; gap: 6px}
+  .brand {font-size: 13px; gap: 6px}
+  .brand svg {width: 24px}
+  .product,#notice {display: none}
+  #status,footer {font-size: 11px}
+  .toolbar {padding: 8px; gap: 5px}
+  .toolbar h1 {font-size: 15px}
+  #ids,.switch button {font-size: 12px; padding: 5px 8px}
+  #ids svg {display: none}
+  .legend {padding: 8px 3px; gap: 7px; font-size: 10px}
+  .legend span {gap: 4px}
+  .legend i {width: 11px}
+  .tabs button {height: 43px; font-size: 13px}
+  .controls {bottom: 8px}
+  #sample {bottom: 58px}
+  #piece .rawFrame {float: right; margin: 8px 0 6px 14px; padding: 7px}
+  #piece .caption {display: none}
+  #raw {height: 72px}
+  .panel {padding: 12px 16px}
+  #piece .block {padding-top: 9px; margin-top: 7px}
+  #piece h2 {font-size: 16px}
+  dl {margin-top: 5px; gap: 4px}
+  dt,dd {font-size: 12px}
+  #pair {top: -12px}
+  #edgeList button {font-size: 14px}
+}
+@media(max-width:420px) {
+  #subtitle {font-size: 10px}
+  #showLib {padding: 5px}
+  #status {font-size: 10px}
+  .toolbar h1 {font-size: 14px}
+}

@@ -1,0 +1,4648 @@
+{
+  "script_sha256": "b050b9008d04a7bfeec979af13fbe1cd9a4e0693b9c2e07daca451ca939542a1",
+  "series": {
+    "100": {
+      "identical_to_exhaustive": true,
+      "input_sha256": "0baf257766360d6822be4f4546f9fe8a970ae1b476b7f3156ffc8228d795c083",
+      "truth": {
+        "neighbors.npy": "850a4568db89fb841e3a151c8d5fbffa494c5ade037e2c59b83b9a96337bc00f",
+        "truth.npy": "ec387cc5146fc44cae1617e3161a8581b81d1a6cc6fcf97d3b7ebe99a3e5443b"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "7c7a4acc4e1c52d589e2f124acd9881e382546bb998f983b07060820daed3241",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.134746,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.737300000000001e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23048,
+            "wall_s": 0.1428278160000218
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 44824,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0012402029999520892,
+            "manifest_sha256": "0bc54b643a1868ff304ec2f1743c3597297a887dd1a5623c8e720df7c7f19001",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "0bc54b643a1868ff304ec2f1743c3597297a887dd1a5623c8e720df7c7f19001",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.14513399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 7.2567e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.14666204699994978
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "ff7fd3a6be6ba473096d6ed5b4620aaf12a7c0f3566a2f7ae0d481e6e5fa368d",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.081399,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.06995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08179700599998796
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0007291010000471942,
+            "manifest_sha256": "cfcb2e82c6862d4aac0cf66554c805c97bad94e1eca3b7ed6d4abd202244651d",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "cfcb2e82c6862d4aac0cf66554c805c97bad94e1eca3b7ed6d4abd202244651d",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09133699999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5668499999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.09161416099993858
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "2ab107d1a4c89c48aee1c82046c1caa07cfe35aff2652c580a66310b80b54da3",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.10034399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.017199999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.10065837900003771
+          },
+          "solver": {
+            "accepted": 130,
+            "capacity_rejections": 0,
+            "comparisons": 130,
+            "compatible_pairs": 130,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0007084399999257585,
+            "manifest_sha256": "8204d269d710ad3b7235ae16b9926faf367448605e7abaae74a5338ba58c0fe4",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 130
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 130,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 130,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9774436090225563,
+              "joined_fragments": 100,
+              "missed_joins": 3,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 130,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "8204d269d710ad3b7235ae16b9926faf367448605e7abaae74a5338ba58c0fe4",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.115299,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.76495e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.11551349299998037
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "7c7a4acc4e1c52d589e2f124acd9881e382546bb998f983b07060820daed3241",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.103003,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.150149999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.1034058579999737
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.00100291500007188,
+            "manifest_sha256": "14b0f53ca4ca70b0de22ef5cb0724f57f4c6142137da9c8932437cb59385975a",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "14b0f53ca4ca70b0de22ef5cb0724f57f4c6142137da9c8932437cb59385975a",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.11336399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.668199999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.11361276099989936
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "99eefd9c6f3c14bef3bf9579dfaa857d8e709a307ddae5439ec593e683f0752e",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.081495,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.0747499999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23048,
+            "wall_s": 0.08175657400011005
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0007224409999935233,
+            "manifest_sha256": "7814518355a704f4fda6fa25ec407c4ed0b3eb3248c456defd25a3e4bb4ecde4",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "7814518355a704f4fda6fa25ec407c4ed0b3eb3248c456defd25a3e4bb4ecde4",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.102366,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.1183e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.10256659099991339
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "f6d60ffcead5ca5ed4fe61785a2d3fc8c248a2b12daf3d801b66c8cb30a55429",
+            "placements.npy": "34e5547ff2e7781dd4030f2f8db695e9b62a5736c5e815e3793a3299084b5d18"
+          },
+          "solve": {
+            "cpu_s": 0.075599,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.77995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.07586949400001686
+          },
+          "solver": {
+            "accepted": 42,
+            "capacity_rejections": 89,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0006049730000086129,
+            "manifest_sha256": "27e3d05308bd896407fb0d7d38f227a8dd1444339006da7dbeb48efce52291f5",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 42,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 58,
+              "conflicted_pages": 0,
+              "correct_joins": 42,
+              "false_joins": 0,
+              "implied_join_recall": 0.3157894736842105,
+              "join_precision": 1.0,
+              "join_recall": 0.3157894736842105,
+              "joined_fragments": 84,
+              "missed_joins": 91,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 7,
+              "placement_precision": 1.0,
+              "placement_recall": 0.06287425149700598,
+              "review_components": 58,
+              "review_joins": 42,
+              "true_joins": 133,
+              "unplaced_fragments": 16
+            },
+            "manifest_sha256": "27e3d05308bd896407fb0d7d38f227a8dd1444339006da7dbeb48efce52291f5",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.112367,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.618349999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.11297572000000855
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "fb37476afa322615e60b5bb3958b4484610014cdcf21d3cfb14b23d6926e09a7",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.08502199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.251099999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08531505899998137
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0007458360000782704,
+            "manifest_sha256": "aa6ed3db765839ece3d480eed3cbd4929769c2cddaba6716c4b05dd27460639f",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "aa6ed3db765839ece3d480eed3cbd4929769c2cddaba6716c4b05dd27460639f",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09972,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.986e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.10000328900002842
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "8a3b6b13ea7afbc537cc0d86d6a6297e2d1d99875cfb9d20c005db9a17e8eb7d",
+            "placements.npy": "bcff501df12d70e8e4515b0772fec0b8eee304401f9f222e5d3e391032f9ec82"
+          },
+          "solve": {
+            "cpu_s": 0.089028,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4514e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08934814400004143
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 131,
+            "compatible_pairs": 131,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 301,
+            "kernel_s": 0.0007677490000332909,
+            "manifest_sha256": "4e3fc84c57840aeb63298375389be947e48bbe968090007f7297da1f3d397478",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9849624060150376,
+              "joined_fragments": 100,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 133,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "4e3fc84c57840aeb63298375389be947e48bbe968090007f7297da1f3d397478",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.10484399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.242199999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.10508165900000677
+          }
+        }
+      }
+    },
+    "1000": {
+      "identical_to_exhaustive": true,
+      "input_sha256": "233747404407f3cdf16ac797eebea946a1d7b21b2f2bc2aaa068028cf3f6f27f",
+      "truth": {
+        "neighbors.npy": "a4cdc213b9da50afe8005bafd755daf7aeea87add48e16f0c9fcc3f41e53e179",
+        "truth.npy": "3642920909ed2b1278e258e13d916e23c65118e5a693a94ff9757f3ffa6b973d"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "bb0110b444208c994ee775df5b0d926e1bc4956a2714ca49c30eb37c7aef69fa",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.144599,
+            "estimated_cpu_kwh_at_18w_per_active_core": 7.22995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30132,
+            "wall_s": 0.14488523399995756
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 4534300,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.03993990600008601,
+            "manifest_sha256": "4aaa07e952d3bcd0af86b4b691bf3302ffb525a6cd78d3ccf5f2beeb48a9f3c0",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "4aaa07e952d3bcd0af86b4b691bf3302ffb525a6cd78d3ccf5f2beeb48a9f3c0",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.132941,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.64705e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32152,
+            "wall_s": 0.13341206300003705
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "d963c20e1ace3e7ea152eaa1ac703693484991a56e37c1775f14d3b91d5cc65f",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.10038599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.019299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30124,
+            "wall_s": 0.1005864979999842
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.008581764000041403,
+            "manifest_sha256": "76ba47a57e21d8bbe0be13f03fcbde4b9d872d4c7adf6a034565c586fbb97799",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "76ba47a57e21d8bbe0be13f03fcbde4b9d872d4c7adf6a034565c586fbb97799",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.13211099999999998,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.60555e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32144,
+            "wall_s": 0.13240648099997543
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "d1ce1dfa54718f1ecfd0fa86668b0779bc413b4f5b6bfdc970a7a2f7accce7e1",
+            "placements.npy": "3e76fee82488308a1772c2fd9c71a84cf1e210e544d7b96eb06ac05fcc2d21a6"
+          },
+          "solve": {
+            "cpu_s": 0.110591,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.52955e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30128,
+            "wall_s": 0.11407730399992033
+          },
+          "solver": {
+            "accepted": 1350,
+            "capacity_rejections": 0,
+            "comparisons": 1350,
+            "compatible_pairs": 1350,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.01013453500002015,
+            "manifest_sha256": "0bfbdf915eefa7d0f6567bfaaa7f4f786c178ffe32a31a42e960ad5d48742c72",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1350
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1350,
+              "complete_pages": 65,
+              "component_purity": 1.0,
+              "components": 69,
+              "conflicted_pages": 0,
+              "correct_joins": 1350,
+              "false_joins": 0,
+              "implied_join_recall": 0.9978632478632479,
+              "join_precision": 1.0,
+              "join_recall": 0.9615384615384616,
+              "joined_fragments": 999,
+              "missed_joins": 54,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 2,
+              "placement_precision": 1.0,
+              "placement_recall": 0.9944293672332524,
+              "review_components": 69,
+              "review_joins": 1350,
+              "true_joins": 1404,
+              "unplaced_fragments": 1
+            },
+            "manifest_sha256": "0bfbdf915eefa7d0f6567bfaaa7f4f786c178ffe32a31a42e960ad5d48742c72",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.18930599999999997,
+            "estimated_cpu_kwh_at_18w_per_active_core": 9.465299999999998e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32148,
+            "wall_s": 0.19347377400004007
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "bb0110b444208c994ee775df5b0d926e1bc4956a2714ca49c30eb37c7aef69fa",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.101012,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.0506e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30120,
+            "wall_s": 0.10160617600001842
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.009764445999962845,
+            "manifest_sha256": "dbd0e19f9df8adbd40277f31abcccf78876e1b5ec7ddc40b3d866878e38d04df",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "dbd0e19f9df8adbd40277f31abcccf78876e1b5ec7ddc40b3d866878e38d04df",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.139341,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.96705e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32148,
+            "wall_s": 0.1397296530000176
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "b2d2469724a30378036d42b1d2a792940f1c874fe3caf60a8cbb61b67b9a75f6",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.129129,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.45645e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30120,
+            "wall_s": 0.13294085400002587
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.010032596999963062,
+            "manifest_sha256": "9947bb2b1bdeee31cbcb80704512c59e28724683e05577d84254292e51fc7824",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "9947bb2b1bdeee31cbcb80704512c59e28724683e05577d84254292e51fc7824",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.131854,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.5927e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32148,
+            "wall_s": 0.1347163629999386
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "7c3f2f6758053d778e0d6ceaecc99ae6c8ab563fb00835f655f352b5789d6a78",
+            "placements.npy": "9b765ce4005596e8bfd2eee5f9ddb41784d4ea6ff3d45bc89c398dec312c5c83"
+          },
+          "solve": {
+            "cpu_s": 0.12565199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.2826e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30132,
+            "wall_s": 0.12584317899995767
+          },
+          "solver": {
+            "accepted": 434,
+            "capacity_rejections": 941,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.009657860000061191,
+            "manifest_sha256": "292b9adc11af5aac1fc653c0ffb9e08887789a051d6eaf94c5cf5dc5a904cb44",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 434,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 566,
+              "conflicted_pages": 0,
+              "correct_joins": 434,
+              "false_joins": 0,
+              "implied_join_recall": 0.3091168091168091,
+              "join_precision": 1.0,
+              "join_recall": 0.3091168091168091,
+              "joined_fragments": 868,
+              "missed_joins": 970,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 67,
+              "placement_precision": 1.0,
+              "placement_recall": 0.06199114412226825,
+              "review_components": 566,
+              "review_joins": 434,
+              "true_joins": 1404,
+              "unplaced_fragments": 132
+            },
+            "manifest_sha256": "292b9adc11af5aac1fc653c0ffb9e08887789a051d6eaf94c5cf5dc5a904cb44",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.129956,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.497799999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32136,
+            "wall_s": 0.13026302000002943
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "0e46ac35c9e6a93ada8bfe965d4f10737f9d2c70875f5f6b04439e804afd0b0f",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.113717,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.68585e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30124,
+            "wall_s": 0.11399577899999258
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.010811754000087603,
+            "manifest_sha256": "b74c8905b18308ac4ee8ebc8cb50581901730036394d4e70e71636f541e36508",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "b74c8905b18308ac4ee8ebc8cb50581901730036394d4e70e71636f541e36508",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.128551,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.42755e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32148,
+            "wall_s": 0.12887184799990337
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "4df9daf165545dabab85c409faf757bf8eedadae84092864b509bf3fb93c9193",
+            "placements.npy": "8979fc7b322c937931d1ba3aa7f57322e22e305c70b981eedb1010998009adff"
+          },
+          "solve": {
+            "cpu_s": 0.11277599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.638799999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 30124,
+            "wall_s": 0.11334274199998617
+          },
+          "solver": {
+            "accepted": 1375,
+            "capacity_rejections": 0,
+            "comparisons": 1379,
+            "compatible_pairs": 1375,
+            "cycle_conflicts": 0,
+            "fragments": 1000,
+            "indexed_sides": 3013,
+            "kernel_s": 0.010744211999963227,
+            "manifest_sha256": "152a569ebd3ffb974ffbe85224312af4ac8ab8855a1e9c0c3c81ea64755cf65d",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1375
+          },
+          "verification": {
+            "fragments": 1000,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 1375,
+              "complete_pages": 67,
+              "component_purity": 1.0,
+              "components": 67,
+              "conflicted_pages": 0,
+              "correct_joins": 1375,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9793447293447294,
+              "joined_fragments": 1000,
+              "missed_joins": 29,
+              "mixed_components": 0,
+              "pages": 67,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 67,
+              "review_joins": 1375,
+              "true_joins": 1404,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "152a569ebd3ffb974ffbe85224312af4ac8ab8855a1e9c0c3c81ea64755cf65d",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.149536,
+            "estimated_cpu_kwh_at_18w_per_active_core": 7.476799999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 32148,
+            "wall_s": 0.15019353899992893
+          }
+        }
+      }
+    },
+    "damage-2026": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.351089,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.755445e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.35591305299999476
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "db93f9b630f61a3513bd1611cc3bfa622308e687a07aaae24c151fdc7e15d38c",
+      "truth": {
+        "neighbors.npy": "050ce7464e2da08803b8b0107836a0c72ba3885072f2d23edf4d6071844bcfb4",
+        "truth.npy": "a0a3f1d32a427c277c48228de3126379824fa59b5a5e3a6913374792872679d9"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.09612599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.806299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.09648579700001392
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 24782,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0008390169999756836,
+            "manifest_sha256": "cb97ef962700131bb256f51352b9836c1512f647cdb884d9bb5a68117c9b6a40",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "cb97ef962700131bb256f51352b9836c1512f647cdb884d9bb5a68117c9b6a40",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.12438899999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.219449999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.12477940299993406
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "9edec4aa20c221dade609001fb6c0666effadedbb82ca702c1da40c8db4684bf",
+            "placements.npy": "a3d713e6770a81ad73a68e0eabe944fdb84a02312a4a6407beda61a7ab1bfa19"
+          },
+          "solve": {
+            "cpu_s": 0.088426,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4213e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08872203400005674
+          },
+          "solver": {
+            "accepted": 2,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0005484880000494741,
+            "manifest_sha256": "f82ede00f423332cfc13af614ceaed4c8d0031eea472f581f2d72f9f7ec4b6a0",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 2
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 2,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 98,
+              "conflicted_pages": 0,
+              "correct_joins": 2,
+              "false_joins": 0,
+              "implied_join_recall": 0.01694915254237288,
+              "join_precision": 1.0,
+              "join_recall": 0.01694915254237288,
+              "joined_fragments": 4,
+              "missed_joins": 116,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": 1.0,
+              "placement_recall": 0.0034482758620689655,
+              "review_components": 98,
+              "review_joins": 2,
+              "true_joins": 118,
+              "unplaced_fragments": 96
+            },
+            "manifest_sha256": "f82ede00f423332cfc13af614ceaed4c8d0031eea472f581f2d72f9f7ec4b6a0",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.111788,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.5894e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.11201777499991294
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.10134599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.067299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.10173471999996764
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 0,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0006815489999780766,
+            "manifest_sha256": "8a14a1675b8c76a98b5dbbd2b9d7cf217440917e61c23c741f738c1df8ce529e",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "8a14a1675b8c76a98b5dbbd2b9d7cf217440917e61c23c741f738c1df8ce529e",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.114566,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.728299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.1148551190000262
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.109139,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.45695e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.10938762599994334
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0007603779999953986,
+            "manifest_sha256": "8dd0ace1f6c4882b6ae5041045405dfb4c731fd7a20f26a1b8b1e1f35f927086",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "8dd0ace1f6c4882b6ae5041045405dfb4c731fd7a20f26a1b8b1e1f35f927086",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.114453,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.72265e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.11492561900001874
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "e1b8074369580c8a2fd742703bae8240d6c108c99abcc8d8598d03eb0376a84d",
+            "placements.npy": "a3d713e6770a81ad73a68e0eabe944fdb84a02312a4a6407beda61a7ab1bfa19"
+          },
+          "solve": {
+            "cpu_s": 0.100322,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.0161e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.10068255700002737
+          },
+          "solver": {
+            "accepted": 2,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0005540869999549614,
+            "manifest_sha256": "1f8f85c9f5af8a7c08bed5478a1edf40ae79045e6e416f844fd66929585a47f5",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 2
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 2,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 98,
+              "conflicted_pages": 0,
+              "correct_joins": 2,
+              "false_joins": 0,
+              "implied_join_recall": 0.01694915254237288,
+              "join_precision": 1.0,
+              "join_recall": 0.01694915254237288,
+              "joined_fragments": 4,
+              "missed_joins": 116,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": 1.0,
+              "placement_recall": 0.0034482758620689655,
+              "review_components": 98,
+              "review_joins": 2,
+              "true_joins": 118,
+              "unplaced_fragments": 96
+            },
+            "manifest_sha256": "1f8f85c9f5af8a7c08bed5478a1edf40ae79045e6e416f844fd66929585a47f5",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.118642,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.9321e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.11884267699997508
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.140413,
+            "estimated_cpu_kwh_at_18w_per_active_core": 7.020650000000001e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.14082433499993385
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0006807380000282137,
+            "manifest_sha256": "9e98de94bf92ef42cc9276e370df2e27a5ae0678f1f92ca093e09102bfc255bf",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "9e98de94bf92ef42cc9276e370df2e27a5ae0678f1f92ca093e09102bfc255bf",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.08927399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4636999999999994e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.0899294060000102
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "42e1387655f2d0d8ff75cab868b4e8c2f62dfd3083f5c38f4a4aab8c733b3547",
+            "placements.npy": "24abf6ce151176b5ee8e4618364f6f2b14718e2847f3c12035f7c8463c0d5060"
+          },
+          "solve": {
+            "cpu_s": 0.094711,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.7355500000000003e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.09491535200004364
+          },
+          "solver": {
+            "accepted": 1,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0007084090000262222,
+            "manifest_sha256": "8b030c9f6dfae4ea3d6a4011fcb38c460432e337752984847fcca6836c43ba3e",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 1
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 1,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 99,
+              "conflicted_pages": 0,
+              "correct_joins": 1,
+              "false_joins": 0,
+              "implied_join_recall": 0.00847457627118644,
+              "join_precision": 1.0,
+              "join_recall": 0.00847457627118644,
+              "joined_fragments": 2,
+              "missed_joins": 117,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": 1.0,
+              "placement_recall": 0.0017241379310344827,
+              "review_components": 99,
+              "review_joins": 1,
+              "true_joins": 118,
+              "unplaced_fragments": 98
+            },
+            "manifest_sha256": "8b030c9f6dfae4ea3d6a4011fcb38c460432e337752984847fcca6836c43ba3e",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.11891199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.945599999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.12009937400000581
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "876f068a4b256eec48f5050106e4c9adcac17d9e7f46edf7420dbf5f93f46931",
+            "placements.npy": "a3d713e6770a81ad73a68e0eabe944fdb84a02312a4a6407beda61a7ab1bfa19"
+          },
+          "solve": {
+            "cpu_s": 0.102141,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.10705e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.10236009400000512
+          },
+          "solver": {
+            "accepted": 2,
+            "capacity_rejections": 0,
+            "comparisons": 9,
+            "compatible_pairs": 2,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 224,
+            "kernel_s": 0.0007145889999264909,
+            "manifest_sha256": "7703f5cee501c05e0891e179d2e8d3fcc2c535f6b820a26a5d34ba37c54a40e4",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 2
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 2,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 98,
+              "conflicted_pages": 0,
+              "correct_joins": 2,
+              "false_joins": 0,
+              "implied_join_recall": 0.01694915254237288,
+              "join_precision": 1.0,
+              "join_recall": 0.01694915254237288,
+              "joined_fragments": 4,
+              "missed_joins": 116,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": 1.0,
+              "placement_recall": 0.0034482758620689655,
+              "review_components": 98,
+              "review_joins": 2,
+              "true_joins": 118,
+              "unplaced_fragments": 96
+            },
+            "manifest_sha256": "7703f5cee501c05e0891e179d2e8d3fcc2c535f6b820a26a5d34ba37c54a40e4",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.099075,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.95375e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.09930160700002943
+          }
+        }
+      }
+    },
+    "damage-2027": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2027,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.298112,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.4905600000000001e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91824,
+        "wall_s": 0.30023770900004365
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "3cde2ba3ce37edbab115cb349d2a42556b1e5de25b53f0f705f21aea2fb7ba47",
+      "truth": {
+        "neighbors.npy": "abb3ef14d0d552608caffdebc0ef9472339de21212c927f26f270956ca000082",
+        "truth.npy": "907be44763ee7ffbc7cd36b62004fafff38e5eef16141b27aacb1f79108c14fe"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.079431,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.97155e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.07962722100000974
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 26127,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0006099109999695429,
+            "manifest_sha256": "9e62eb4f8ae9d46c72b61124e723ff86ef237d457e1513f12dbebc146b055354",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "9e62eb4f8ae9d46c72b61124e723ff86ef237d457e1513f12dbebc146b055354",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.098662,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.9331e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.09886262399993484
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.07643199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.821599999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08719191399995907
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.00048044499999377877,
+            "manifest_sha256": "64212deaa4e74c5fcf5d0365068394362efb0bda996e02059939d64c5e1b6e6b",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "64212deaa4e74c5fcf5d0365068394362efb0bda996e02059939d64c5e1b6e6b",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.095219,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.7609499999999995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.09545085000002018
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.10896,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.448e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23184,
+            "wall_s": 0.10938290900003267
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 0,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0006928049999714858,
+            "manifest_sha256": "45115535d6666442be8a0993bb685c2402ef13a3e8324dcc24706a84e2d589ba",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "45115535d6666442be8a0993bb685c2402ef13a3e8324dcc24706a84e2d589ba",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.10728399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.364199999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.10813840100001926
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.102206,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.1103e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.10241748999999345
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0007964820000552209,
+            "manifest_sha256": "1d582e4947c5265417691cb86bebc93076a93f8d0665e7139dcbd9f5226ae69c",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "1d582e4947c5265417691cb86bebc93076a93f8d0665e7139dcbd9f5226ae69c",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.098993,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.94965e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.1001662920000399
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.093424,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.6711999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23168,
+            "wall_s": 0.0944056329999512
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0006291600000167819,
+            "manifest_sha256": "f90edd9aaff6d8a8c8e3fc68cae7a2e61da8c0573292afafaccf07db328d4a40",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "f90edd9aaff6d8a8c8e3fc68cae7a2e61da8c0573292afafaccf07db328d4a40",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09196599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5982999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.09224875699999302
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.08560999999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.280499999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.08592959899999641
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0005745180000076289,
+            "manifest_sha256": "39ce86fb108d58899afa952a60609f5eb316d857f560d1f813a0160511518b21",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "39ce86fb108d58899afa952a60609f5eb316d857f560d1f813a0160511518b21",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.119916,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.995799999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.12024978600004488
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.077566,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.8783e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.07777137499999753
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.000509448999991946,
+            "manifest_sha256": "5288d2f7225672124690eb79cde5e8d63aeffc4a9caaf4d959ea776726c10dea",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "5288d2f7225672124690eb79cde5e8d63aeffc4a9caaf4d959ea776726c10dea",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.0911,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5549999999999997e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.09133669000004829
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.085398,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.2699e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.08576926800003548
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 7,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 230,
+            "kernel_s": 0.0007954799999652096,
+            "manifest_sha256": "bb65541c010cc5ba27df6fb531ab1cd3a36a2cf8beb8b7d09f67baaca9d24e40",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 113,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 113,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "bb65541c010cc5ba27df6fb531ab1cd3a36a2cf8beb8b7d09f67baaca9d24e40",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.10691399999999998,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.345699999999998e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.10724827700005335
+          }
+        }
+      }
+    },
+    "damage-2028": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 24,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.18,
+        "missing_cells": 28,
+        "numpy": "2.3.5",
+        "occlusion": 0.22,
+        "pages_before_loss": 8,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2028,
+        "size": 48,
+        "stress": true,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.355398,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.77699e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91704,
+        "wall_s": 0.3597914709999941
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "2964e9385e4d770bec6901a7e4b7dab59155b12f52b785e574fea61c892377cd",
+      "truth": {
+        "neighbors.npy": "82237504bdd44c28e3514dc373297c0ec72052dbac084b0a2b8dd9552ab9390a",
+        "truth.npy": "fe02ab096fddc5d6a09691cf098760df684b43d03365e0014eba51aa159dc8f6"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.09051799999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5258999999999995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23064,
+            "wall_s": 0.09073427099997389
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 29909,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.000650931999985005,
+            "manifest_sha256": "aa9749e650c4acec05ce4ed2f3142a2db9b2362a101f2f1ebe0ff26f2a583029",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "aa9749e650c4acec05ce4ed2f3142a2db9b2362a101f2f1ebe0ff26f2a583029",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.094126,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.7063e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.09438421999993807
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.121378,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.0689e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.12165921899998011
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.001483181999901717,
+            "manifest_sha256": "a9fbdc9f46fbb9b8380d693fc654dfcce3c2c17a7ad050e66bcb924dd4540e44",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "a9fbdc9f46fbb9b8380d693fc654dfcce3c2c17a7ad050e66bcb924dd4540e44",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.10908899999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.45445e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.1093426580000596
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.101383,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.06915e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.10162979199992606
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 0,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0005485379999754514,
+            "manifest_sha256": "509799bb122cffc108b9dfbbcadb24897936762a1964fd2cf974418f7dbefb99",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "509799bb122cffc108b9dfbbcadb24897936762a1964fd2cf974418f7dbefb99",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.101772,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.0886e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26028,
+            "wall_s": 0.10227402900000016
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.129932,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.4966e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.13037026100005278
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0005408460000353443,
+            "manifest_sha256": "c0dc69762238f969a7a18d9c325a082aeeb71a6cd0822911fd927c9d415f55d8",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "c0dc69762238f969a7a18d9c325a082aeeb71a6cd0822911fd927c9d415f55d8",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.13447199999999998,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.723599999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.1353700539999636
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.093504,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.6752000000000005e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.09371133100000861
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0006045439999979862,
+            "manifest_sha256": "b211ff3efb4c5e58b934e7bdf07e36f87ca64e1f1fdca67c7156c5dd8c783a71",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "b211ff3efb4c5e58b934e7bdf07e36f87ca64e1f1fdca67c7156c5dd8c783a71",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.101143,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.05715e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.10166949699998895
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.09370300000000001,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.6851500000000004e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.09396630100002312
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0006542690000514995,
+            "manifest_sha256": "9660a2750e2ee25fccebed7f94aafe76020f0bc5a398c604f033a709f680e17c",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "9660a2750e2ee25fccebed7f94aafe76020f0bc5a398c604f033a709f680e17c",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.105221,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.26105e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.1057156209999448
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.111067,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.55335e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23048,
+            "wall_s": 0.11129355100001703
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0009835060000114026,
+            "manifest_sha256": "4e930094ccf9505682d9c73287fa814180cb77a809253a24393d3f80589a8e05",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "4e930094ccf9505682d9c73287fa814180cb77a809253a24393d3f80589a8e05",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.134516,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.7258e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.1347880939999868
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "f44c5537960f437a767e10c9ec2607c92b5f0cd75d6bb46fb8073029f752b950",
+            "placements.npy": "3dbafcd01d14e94b8e0dde1fb03116390e900844eee83e05736f504a37df1782"
+          },
+          "solve": {
+            "cpu_s": 0.107404,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.3702e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23048,
+            "wall_s": 0.10777612900005806
+          },
+          "solver": {
+            "accepted": 0,
+            "capacity_rejections": 0,
+            "comparisons": 16,
+            "compatible_pairs": 0,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 246,
+            "kernel_s": 0.0005732070000021849,
+            "manifest_sha256": "ed938823dab24b585aa1692c344328bf36bb3e6c3fbafa29452cdf8cdbbf58c0",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 0
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 0,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 100,
+              "conflicted_pages": 0,
+              "correct_joins": 0,
+              "false_joins": 0,
+              "implied_join_recall": 0.0,
+              "join_precision": null,
+              "join_recall": 0.0,
+              "joined_fragments": 0,
+              "missed_joins": 118,
+              "mixed_components": 0,
+              "pages": 8,
+              "partial_pages": 8,
+              "placement_precision": null,
+              "placement_recall": 0.0,
+              "review_components": 100,
+              "review_joins": 0,
+              "true_joins": 118,
+              "unplaced_fragments": 100
+            },
+            "manifest_sha256": "ed938823dab24b585aa1692c344328bf36bb3e6c3fbafa29452cdf8cdbbf58c0",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.125449,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.27245e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.1258581920000097
+          }
+        }
+      }
+    },
+    "demo": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "1d87647f59eaee9bbdbdcb7961214bfce802896429dee98b13051da6532e6efe",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": false,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 240,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.457611,
+        "estimated_cpu_kwh_at_18w_per_active_core": 2.288055e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 96244,
+        "wall_s": 0.47840260399993895
+      },
+      "input_sha256": "99a044651ba734b99929b6938c846806d681a76780a5d4b2d307fcfb8337b395",
+      "truth": {
+        "neighbors.npy": "cbe2801223fd3c0dbb2d1e2978b30ae033af1067a8842cbe4f61e926ea4dc7a4",
+        "truth.npy": "51361a22954cf3b20768b5e08f8259dbe6fe2f150c15f44917f1259710edf2e9"
+      },
+      "variants": {
+        "fused": {
+          "files": {
+            "joins.npy": "36d991872d233974acd2db04159f46c4a8945b1f381c392199ae73fb6e49131a",
+            "placements.npy": "7460ba52ee51c2915d96bed7e1e3c38a7833f4d8a4af852e8ca75ba36866b255"
+          },
+          "solve": {
+            "cpu_s": 0.13880399999999998,
+            "estimated_cpu_kwh_at_18w_per_active_core": 6.940199999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 39824,
+            "wall_s": 0.13908724800000982
+          },
+          "solver": {
+            "accepted": 130,
+            "capacity_rejections": 0,
+            "comparisons": 130,
+            "compatible_pairs": 130,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.013066621999996642,
+            "manifest_sha256": "08cc477d4c47944f9afa644dd09b747e901daad8b78cf26a3f66476198deb0df",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 130
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 130,
+              "complete_pages": 5,
+              "component_purity": 1.0,
+              "components": 9,
+              "conflicted_pages": 0,
+              "correct_joins": 130,
+              "false_joins": 0,
+              "implied_join_recall": 0.9848484848484849,
+              "join_precision": 1.0,
+              "join_recall": 0.9848484848484849,
+              "joined_fragments": 99,
+              "missed_joins": 2,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 2,
+              "placement_precision": 1.0,
+              "placement_recall": 0.9309309309309309,
+              "review_components": 9,
+              "review_joins": 130,
+              "true_joins": 132,
+              "unplaced_fragments": 1
+            },
+            "manifest_sha256": "08cc477d4c47944f9afa644dd09b747e901daad8b78cf26a3f66476198deb0df",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.204207,
+            "estimated_cpu_kwh_at_18w_per_active_core": 1.021035e-06,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 42308,
+            "wall_s": 0.2058100020000211
+          }
+        }
+      }
+    },
+    "repeated-2026": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2026,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.322186,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.6109299999999999e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.3259923370000024
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "eaf5103cf26f9a9e51f46d138792c9d11cf5111b64ad267ba14d2002db664c4d",
+      "truth": {
+        "neighbors.npy": "cbe2801223fd3c0dbb2d1e2978b30ae033af1067a8842cbe4f61e926ea4dc7a4",
+        "truth.npy": "2c3224cf0158300160414d1249adf383a3d31534a876ea02bb385a671c30a78b"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "c50e15cee2da972454303d0c22e6c19c1fc4d9de7f61abd7726a445c931e312f",
+            "placements.npy": "84bd11086511e62daffdc1218b1169e6d9aa80bab26b48284eb1b7645814e32e"
+          },
+          "solve": {
+            "cpu_s": 0.07638299999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.8191499999999994e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.07657353699994474
+          },
+          "solver": {
+            "accepted": 116,
+            "capacity_rejections": 0,
+            "comparisons": 44226,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0008547520000092845,
+            "manifest_sha256": "50c229baf4ddb04261b1643c272a1ffa9d537f299c582dd99824aa9b3b8bbe17",
+            "overlap_rejections": 2,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 118
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 116,
+              "complete_pages": 4,
+              "component_purity": 0.99,
+              "components": 13,
+              "conflicted_pages": 2,
+              "correct_joins": 115,
+              "false_joins": 1,
+              "implied_join_recall": 0.9242424242424242,
+              "join_precision": 0.9913793103448276,
+              "join_recall": 0.8712121212121212,
+              "joined_fragments": 95,
+              "missed_joins": 17,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 1,
+              "placement_precision": 0.9964973730297724,
+              "placement_recall": 0.8543543543543544,
+              "review_components": 13,
+              "review_joins": 116,
+              "true_joins": 132,
+              "unplaced_fragments": 5
+            },
+            "manifest_sha256": "50c229baf4ddb04261b1643c272a1ffa9d537f299c582dd99824aa9b3b8bbe17",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.087437,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.37185e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26048,
+            "wall_s": 0.08763634299998557
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "e355d69071022297acdd018569efa19ccac1d7d1ba903490b836f8ff41376bb4",
+            "placements.npy": "f45cc663013b0197dfb150cf135eec353cc4cba4b42b57f529e1f9b5767ee7c5"
+          },
+          "solve": {
+            "cpu_s": 0.081936,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.0968e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08215639299999111
+          },
+          "solver": {
+            "accepted": 107,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0007571600000346734,
+            "manifest_sha256": "ae88c06a9887d6dc7d383cddcbb373cb317b0703690d955a1ff5d995e0af9d59",
+            "overlap_rejections": 2,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 109
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 107,
+              "complete_pages": 2,
+              "component_purity": 0.99,
+              "components": 18,
+              "conflicted_pages": 2,
+              "correct_joins": 106,
+              "false_joins": 1,
+              "implied_join_recall": 0.8636363636363636,
+              "join_precision": 0.9906542056074766,
+              "join_recall": 0.803030303030303,
+              "joined_fragments": 91,
+              "missed_joins": 26,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.9959839357429718,
+              "placement_recall": 0.7447447447447447,
+              "review_components": 18,
+              "review_joins": 107,
+              "true_joins": 132,
+              "unplaced_fragments": 9
+            },
+            "manifest_sha256": "ae88c06a9887d6dc7d383cddcbb373cb317b0703690d955a1ff5d995e0af9d59",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.10758999999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.3795e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.10785771100006514
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "c50e15cee2da972454303d0c22e6c19c1fc4d9de7f61abd7726a445c931e312f",
+            "placements.npy": "84bd11086511e62daffdc1218b1169e6d9aa80bab26b48284eb1b7645814e32e"
+          },
+          "solve": {
+            "cpu_s": 0.074197,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.70985e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.07440630600001441
+          },
+          "solver": {
+            "accepted": 116,
+            "capacity_rejections": 0,
+            "comparisons": 238,
+            "compatible_pairs": 238,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0007006689999116134,
+            "manifest_sha256": "354740f7ec7a773ceaff5d5cdf0c461936dcdb40d8d257adca8969a4a5a207e4",
+            "overlap_rejections": 2,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 118
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 116,
+              "complete_pages": 4,
+              "component_purity": 0.99,
+              "components": 13,
+              "conflicted_pages": 2,
+              "correct_joins": 115,
+              "false_joins": 1,
+              "implied_join_recall": 0.9242424242424242,
+              "join_precision": 0.9913793103448276,
+              "join_recall": 0.8712121212121212,
+              "joined_fragments": 95,
+              "missed_joins": 17,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 1,
+              "placement_precision": 0.9964973730297724,
+              "placement_recall": 0.8543543543543544,
+              "review_components": 13,
+              "review_joins": 116,
+              "true_joins": 132,
+              "unplaced_fragments": 5
+            },
+            "manifest_sha256": "354740f7ec7a773ceaff5d5cdf0c461936dcdb40d8d257adca8969a4a5a207e4",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.099849,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.99245e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.10005880000005618
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "c50e15cee2da972454303d0c22e6c19c1fc4d9de7f61abd7726a445c931e312f",
+            "placements.npy": "84bd11086511e62daffdc1218b1169e6d9aa80bab26b48284eb1b7645814e32e"
+          },
+          "solve": {
+            "cpu_s": 0.090052,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5025999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23064,
+            "wall_s": 0.09036353599992708
+          },
+          "solver": {
+            "accepted": 116,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0008795690000624745,
+            "manifest_sha256": "212899f9704a9c9a228a49dde57ca7c12eea5bf0d0adb71f9c9fc9f94a1a2370",
+            "overlap_rejections": 2,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 118
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 116,
+              "complete_pages": 4,
+              "component_purity": 0.99,
+              "components": 13,
+              "conflicted_pages": 2,
+              "correct_joins": 115,
+              "false_joins": 1,
+              "implied_join_recall": 0.9242424242424242,
+              "join_precision": 0.9913793103448276,
+              "join_recall": 0.8712121212121212,
+              "joined_fragments": 95,
+              "missed_joins": 17,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 1,
+              "placement_precision": 0.9964973730297724,
+              "placement_recall": 0.8543543543543544,
+              "review_components": 13,
+              "review_joins": 116,
+              "true_joins": 132,
+              "unplaced_fragments": 5
+            },
+            "manifest_sha256": "212899f9704a9c9a228a49dde57ca7c12eea5bf0d0adb71f9c9fc9f94a1a2370",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09691799999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.845899999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.09719625399998222
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "ed77ecd55cfab122e5f04655b5a9fec8329f3cd54630d3122929bc20ffee3575",
+            "placements.npy": "8685bd4c0a55bc54f2291df153fcb33f101f1108bc3b8ae33dcd032efb0a4577"
+          },
+          "solve": {
+            "cpu_s": 0.095894,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.794699999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23184,
+            "wall_s": 0.0960789590000104
+          },
+          "solver": {
+            "accepted": 24,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0006371230000468131,
+            "manifest_sha256": "46a7044ccd0fdc776d628f7c783b3a7f34cf390a7b213ac32318f04e5c139fe5",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 24
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 24,
+              "complete_pages": 1,
+              "component_purity": 0.98,
+              "components": 81,
+              "conflicted_pages": 2,
+              "correct_joins": 21,
+              "false_joins": 3,
+              "implied_join_recall": 0.1590909090909091,
+              "join_precision": 0.875,
+              "join_recall": 0.1590909090909091,
+              "joined_fragments": 22,
+              "missed_joins": 111,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 4,
+              "placement_precision": 0.9252336448598131,
+              "placement_recall": 0.14864864864864866,
+              "review_components": 81,
+              "review_joins": 24,
+              "true_joins": 132,
+              "unplaced_fragments": 78
+            },
+            "manifest_sha256": "46a7044ccd0fdc776d628f7c783b3a7f34cf390a7b213ac32318f04e5c139fe5",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09108699999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.55435e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.09130773300000783
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "7ec8155767144c8d98c181830674fed55a0e0e1bae3d6719dc5f29a37cf3ba0e",
+            "placements.npy": "d1b420542825e0595956bc86d7dfaf7c6156127805e40c2e5a7e0ad451009be8"
+          },
+          "solve": {
+            "cpu_s": 0.079755,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.9877500000000005e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.08002881800007344
+          },
+          "solver": {
+            "accepted": 38,
+            "capacity_rejections": 80,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0006492779999689446,
+            "manifest_sha256": "1e938f8d6c3f683dcd69565e73a65c87567af75af96d1803bc6e1a1f1f7a08c2",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 118
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 38,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 62,
+              "conflicted_pages": 0,
+              "correct_joins": 38,
+              "false_joins": 0,
+              "implied_join_recall": 0.2878787878787879,
+              "join_precision": 1.0,
+              "join_recall": 0.2878787878787879,
+              "joined_fragments": 76,
+              "missed_joins": 94,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 7,
+              "placement_precision": 1.0,
+              "placement_recall": 0.057057057057057055,
+              "review_components": 62,
+              "review_joins": 38,
+              "true_joins": 132,
+              "unplaced_fragments": 24
+            },
+            "manifest_sha256": "1e938f8d6c3f683dcd69565e73a65c87567af75af96d1803bc6e1a1f1f7a08c2",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.091875,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.59375e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.09211219700000584
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "e74f598deb140085a5085cc83a6e8a4c50623429c14734b2c35e532f65cca9f7",
+            "placements.npy": "42dc6245487f4a71c0fad1fdec0f22f997dc3f3e8540841c469f689092ae4af8"
+          },
+          "solve": {
+            "cpu_s": 0.117126,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.856299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.11787515000003168
+          },
+          "solver": {
+            "accepted": 99,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0007521129999759069,
+            "manifest_sha256": "3eec28b82953d7c7ffda4a23c88ae2742f27c53809b009a8a060c41f7d39d783",
+            "overlap_rejections": 3,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 102
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 99,
+              "complete_pages": 2,
+              "component_purity": 0.98,
+              "components": 20,
+              "conflicted_pages": 2,
+              "correct_joins": 96,
+              "false_joins": 3,
+              "implied_join_recall": 0.803030303030303,
+              "join_precision": 0.9696969696969697,
+              "join_recall": 0.7272727272727273,
+              "joined_fragments": 88,
+              "missed_joins": 36,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.9629629629629629,
+              "placement_recall": 0.7027027027027027,
+              "review_components": 20,
+              "review_joins": 99,
+              "true_joins": 132,
+              "unplaced_fragments": 12
+            },
+            "manifest_sha256": "3eec28b82953d7c7ffda4a23c88ae2742f27c53809b009a8a060c41f7d39d783",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.103849,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.19245e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.1042692270000316
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "db24f8d3b17bf010e682a0d0e8a01b3bbc4d3cf343b0e13cb41dcb9914600f84",
+            "placements.npy": "7bfd76d7c8b2ca8979c7c9d240c0c122b1c919c347946af06d50d7d3661d322c"
+          },
+          "solve": {
+            "cpu_s": 0.08017,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.0085e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08047879499997634
+          },
+          "solver": {
+            "accepted": 104,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 299,
+            "kernel_s": 0.0008290829999850757,
+            "manifest_sha256": "709a62c36dae64353865d4b4be5d17208a17c11bc0e8032200883755b227393c",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 105
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 104,
+              "complete_pages": 3,
+              "component_purity": 0.98,
+              "components": 15,
+              "conflicted_pages": 2,
+              "correct_joins": 102,
+              "false_joins": 2,
+              "implied_join_recall": 0.8787878787878788,
+              "join_precision": 0.9807692307692307,
+              "join_recall": 0.7727272727272727,
+              "joined_fragments": 92,
+              "missed_joins": 30,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 2,
+              "placement_precision": 0.9611307420494699,
+              "placement_recall": 0.8168168168168168,
+              "review_components": 15,
+              "review_joins": 104,
+              "true_joins": 132,
+              "unplaced_fragments": 8
+            },
+            "manifest_sha256": "709a62c36dae64353865d4b4be5d17208a17c11bc0e8032200883755b227393c",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.097421,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.87105e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26160,
+            "wall_s": 0.09765012999991995
+          }
+        }
+      }
+    },
+    "repeated-2027": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2027,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.229567,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.147835e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91828,
+        "wall_s": 0.23103233900008036
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "aeebe23c26557313a931b9fac04350bbab9660013b7262183e374093300e3918",
+      "truth": {
+        "neighbors.npy": "fe5a891b41f45eb603482163cf5060dca18c2fca09299944063073a2a6515112",
+        "truth.npy": "1fe8ae41895cdb60a79be9ec91e78625ae4cc98e0a5fde168323734de304dedf"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "41fc0ada8d14f5046b9ef6874bfe4247192cd3e7e0e03d6896d6a7f9ba951141",
+            "placements.npy": "512e90ea90e2fc73c5ccd10ac31fb4e0638ece9efa99e63c720c19bf0eeb0c7e"
+          },
+          "solve": {
+            "cpu_s": 0.07614399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.8071999999999993e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.07654000899992752
+          },
+          "solver": {
+            "accepted": 111,
+            "capacity_rejections": 0,
+            "comparisons": 46326,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008568899999090718,
+            "manifest_sha256": "34a1d0a78e7ec26e2881f3c571aad857223633873f763881dbcbd69f64b23997",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 112
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 111,
+              "complete_pages": 2,
+              "component_purity": 0.99,
+              "components": 16,
+              "conflicted_pages": 2,
+              "correct_joins": 110,
+              "false_joins": 1,
+              "implied_join_recall": 0.8905109489051095,
+              "join_precision": 0.990990990990991,
+              "join_recall": 0.8029197080291971,
+              "joined_fragments": 92,
+              "missed_joins": 27,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.998165137614679,
+              "placement_recall": 0.8107302533532041,
+              "review_components": 16,
+              "review_joins": 111,
+              "true_joins": 137,
+              "unplaced_fragments": 8
+            },
+            "manifest_sha256": "34a1d0a78e7ec26e2881f3c571aad857223633873f763881dbcbd69f64b23997",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09887,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.9435e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.09919555499993749
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "5af2325dae6589f270632011315542fc0f7c58efa025639f9401bf248dc0a7bf",
+            "placements.npy": "9d5c62643e1513af658bd387afcd5c16c563e42bbcaba1ac93bb0cf1e1a609af"
+          },
+          "solve": {
+            "cpu_s": 0.077263,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.86315e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.07751575300005697
+          },
+          "solver": {
+            "accepted": 104,
+            "capacity_rejections": 0,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008398389999229039,
+            "manifest_sha256": "15cdf13d390710b7ce447ba40881f88c3396a5bdc75f6aa748a8ff143c88b6c1",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 104
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 104,
+              "complete_pages": 2,
+              "component_purity": 0.98,
+              "components": 19,
+              "conflicted_pages": 2,
+              "correct_joins": 103,
+              "false_joins": 1,
+              "implied_join_recall": 0.8394160583941606,
+              "join_precision": 0.9903846153846154,
+              "join_recall": 0.7518248175182481,
+              "joined_fragments": 89,
+              "missed_joins": 34,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.9647058823529412,
+              "placement_recall": 0.7332339791356185,
+              "review_components": 19,
+              "review_joins": 104,
+              "true_joins": 137,
+              "unplaced_fragments": 11
+            },
+            "manifest_sha256": "15cdf13d390710b7ce447ba40881f88c3396a5bdc75f6aa748a8ff143c88b6c1",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.105489,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.27445e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.10573554999996304
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "41fc0ada8d14f5046b9ef6874bfe4247192cd3e7e0e03d6896d6a7f9ba951141",
+            "placements.npy": "512e90ea90e2fc73c5ccd10ac31fb4e0638ece9efa99e63c720c19bf0eeb0c7e"
+          },
+          "solve": {
+            "cpu_s": 0.085654,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.2826999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23180,
+            "wall_s": 0.08615825000003952
+          },
+          "solver": {
+            "accepted": 111,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0007694189999938317,
+            "manifest_sha256": "9e09a106befa2e59e1a2d6bda7a50bd49d22c12adcd46f4a981998b1c4a0d67b",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 112
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 111,
+              "complete_pages": 2,
+              "component_purity": 0.99,
+              "components": 16,
+              "conflicted_pages": 2,
+              "correct_joins": 110,
+              "false_joins": 1,
+              "implied_join_recall": 0.8905109489051095,
+              "join_precision": 0.990990990990991,
+              "join_recall": 0.8029197080291971,
+              "joined_fragments": 92,
+              "missed_joins": 27,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.998165137614679,
+              "placement_recall": 0.8107302533532041,
+              "review_components": 16,
+              "review_joins": 111,
+              "true_joins": 137,
+              "unplaced_fragments": 8
+            },
+            "manifest_sha256": "9e09a106befa2e59e1a2d6bda7a50bd49d22c12adcd46f4a981998b1c4a0d67b",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.11146,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.573e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26036,
+            "wall_s": 0.11170113900004708
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "41fc0ada8d14f5046b9ef6874bfe4247192cd3e7e0e03d6896d6a7f9ba951141",
+            "placements.npy": "512e90ea90e2fc73c5ccd10ac31fb4e0638ece9efa99e63c720c19bf0eeb0c7e"
+          },
+          "solve": {
+            "cpu_s": 0.08874599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4372999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08903464200000144
+          },
+          "solver": {
+            "accepted": 111,
+            "capacity_rejections": 0,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008017170000584883,
+            "manifest_sha256": "cb9f3e8cfca46e682961ada96ca791fb0ac59bfe8634b9654546a4715242dc3e",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 112
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 111,
+              "complete_pages": 2,
+              "component_purity": 0.99,
+              "components": 16,
+              "conflicted_pages": 2,
+              "correct_joins": 110,
+              "false_joins": 1,
+              "implied_join_recall": 0.8905109489051095,
+              "join_precision": 0.990990990990991,
+              "join_recall": 0.8029197080291971,
+              "joined_fragments": 92,
+              "missed_joins": 27,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 3,
+              "placement_precision": 0.998165137614679,
+              "placement_recall": 0.8107302533532041,
+              "review_components": 16,
+              "review_joins": 111,
+              "true_joins": 137,
+              "unplaced_fragments": 8
+            },
+            "manifest_sha256": "cb9f3e8cfca46e682961ada96ca791fb0ac59bfe8634b9654546a4715242dc3e",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.114991,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.749549999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.11539826199998515
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "eed92faa60c290b86d2952a4d992c6132f70604d42ca0a7075441dc697ac1cb9",
+            "placements.npy": "2480c29b178c3a046723ff08b323adb335c2cb968ee4d5e65c5392de153a2774"
+          },
+          "solve": {
+            "cpu_s": 0.09127199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5636e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.09147832199994355
+          },
+          "solver": {
+            "accepted": 17,
+            "capacity_rejections": 0,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0006157469999834575,
+            "manifest_sha256": "ebca9fdcff9c2476e328d448d48282af37db034355af73da085a9557c2711278",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 17
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 17,
+              "complete_pages": 0,
+              "component_purity": 0.99,
+              "components": 88,
+              "conflicted_pages": 2,
+              "correct_joins": 16,
+              "false_joins": 1,
+              "implied_join_recall": 0.11678832116788321,
+              "join_precision": 0.9411764705882353,
+              "join_recall": 0.11678832116788321,
+              "joined_fragments": 14,
+              "missed_joins": 121,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 5,
+              "placement_precision": 0.9850746268656716,
+              "placement_recall": 0.09836065573770492,
+              "review_components": 88,
+              "review_joins": 17,
+              "true_joins": 137,
+              "unplaced_fragments": 86
+            },
+            "manifest_sha256": "ebca9fdcff9c2476e328d448d48282af37db034355af73da085a9557c2711278",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.11756099999999998,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.878049999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26032,
+            "wall_s": 0.11781510699995579
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "cc2de232c65e460667a4bad6da465ffbce61532a8b2ce28ca01e3c2e094c3060",
+            "placements.npy": "2649d150c3e8f70fee526f5798301f19d61ab82d2429829dd608f6e4ad8ae215"
+          },
+          "solve": {
+            "cpu_s": 0.08405399999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.2026999999999994e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.08433283300007588
+          },
+          "solver": {
+            "accepted": 37,
+            "capacity_rejections": 75,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0009532310000395228,
+            "manifest_sha256": "9f55b96d0aa5d717020304badb13fb2509ebbd496f9e59423da0fe15529ff9b0",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 112
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 37,
+              "complete_pages": 0,
+              "component_purity": 0.99,
+              "components": 63,
+              "conflicted_pages": 2,
+              "correct_joins": 36,
+              "false_joins": 1,
+              "implied_join_recall": 0.26277372262773724,
+              "join_precision": 0.972972972972973,
+              "join_recall": 0.26277372262773724,
+              "joined_fragments": 74,
+              "missed_joins": 101,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 5,
+              "placement_precision": 0.972972972972973,
+              "placement_recall": 0.05365126676602087,
+              "review_components": 63,
+              "review_joins": 37,
+              "true_joins": 137,
+              "unplaced_fragments": 26
+            },
+            "manifest_sha256": "9f55b96d0aa5d717020304badb13fb2509ebbd496f9e59423da0fe15529ff9b0",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.08743000000000001,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.3715e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.08773088599991752
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "494a0dab6d78db2002d1a8c1f43680aba42f6a9183708a54200391ad0281b83c",
+            "placements.npy": "204ad2565382e89ac0163697f5f4e597877222b7c78a02b2835ea3c74e5165e4"
+          },
+          "solve": {
+            "cpu_s": 0.07905899999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.9529499999999997e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.07927996099999746
+          },
+          "solver": {
+            "accepted": 97,
+            "capacity_rejections": 0,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008564400000068417,
+            "manifest_sha256": "ada1a1ca509ca49f03a2b35e1c942213ce2c13733967c57c10db7fc2cee27e9a",
+            "overlap_rejections": 2,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 99
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 97,
+              "complete_pages": 2,
+              "component_purity": 0.95,
+              "components": 24,
+              "conflicted_pages": 4,
+              "correct_joins": 94,
+              "false_joins": 3,
+              "implied_join_recall": 0.7591240875912408,
+              "join_precision": 0.9690721649484536,
+              "join_recall": 0.6861313868613139,
+              "joined_fragments": 85,
+              "missed_joins": 43,
+              "mixed_components": 3,
+              "pages": 7,
+              "partial_pages": 1,
+              "placement_precision": 0.9139072847682119,
+              "placement_recall": 0.61698956780924,
+              "review_components": 24,
+              "review_joins": 97,
+              "true_joins": 137,
+              "unplaced_fragments": 15
+            },
+            "manifest_sha256": "ada1a1ca509ca49f03a2b35e1c942213ce2c13733967c57c10db7fc2cee27e9a",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.088018,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4009e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26048,
+            "wall_s": 0.08830311999997775
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "c9b7267cfcdbcb4ee40c20e5e2fc993d52145536c14d967ef605fd92d842f1e8",
+            "placements.npy": "56146e69752ac431f5f25fac5774d2d8b31edf84cbae91e53cc43cce1ed035b7"
+          },
+          "solve": {
+            "cpu_s": 0.085008,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.2504e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23180,
+            "wall_s": 0.08522940099999232
+          },
+          "solver": {
+            "accepted": 82,
+            "capacity_rejections": 0,
+            "comparisons": 253,
+            "compatible_pairs": 253,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0012699430000111533,
+            "manifest_sha256": "c2a7bea482ec72021da1146a881ed56517d634cdf5fd885f46ee6a028ed8fe7d",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 82
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 82,
+              "complete_pages": 2,
+              "component_purity": 0.97,
+              "components": 36,
+              "conflicted_pages": 4,
+              "correct_joins": 80,
+              "false_joins": 2,
+              "implied_join_recall": 0.5985401459854015,
+              "join_precision": 0.975609756097561,
+              "join_recall": 0.583941605839416,
+              "joined_fragments": 75,
+              "missed_joins": 57,
+              "mixed_components": 2,
+              "pages": 7,
+              "partial_pages": 1,
+              "placement_precision": 0.9693251533742331,
+              "placement_recall": 0.47093889716840537,
+              "review_components": 36,
+              "review_joins": 82,
+              "true_joins": 137,
+              "unplaced_fragments": 25
+            },
+            "manifest_sha256": "c2a7bea482ec72021da1146a881ed56517d634cdf5fd885f46ee6a028ed8fe7d",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.09525199999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.7625999999999995e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26052,
+            "wall_s": 0.09552086000007876
+          }
+        }
+      }
+    },
+    "repeated-2028": {
+      "dataset": {
+        "cells_per_page": 16,
+        "channels": [
+          "observed mask",
+          "recto",
+          "registered verso"
+        ],
+        "count": 100,
+        "discoloration": 8,
+        "generator_sha256": {
+          "generate.py": "222958a9be13283253135ca27127585cce33ed3fefbff2882ad8c40c264437d1",
+          "synthesize.cpp": "cb3f3aa0da692bd56adda69b85875658d5cdef673afe2f0efa80332125ab706c"
+        },
+        "historical_source": {
+          "crop_xyxy": [
+            260,
+            460,
+            2860,
+            3060
+          ],
+          "name": "United States Constitution, page 1 (1787), US National Archives",
+          "path": "data/constitution.jpg",
+          "sampling": "recto of every eighth page starting at zero, grayscale Lanczos",
+          "sha256": "9c159ca9863f52ad038805e43c9e68ec24961ba5d7ac07b47e235fd442b3de1a"
+        },
+        "ink_plates_sha256": "47f78df2383cdae9f49b6263303f7319f309fb247908bc5c2e43f50468fac936",
+        "missing": 0.07,
+        "missing_cells": 12,
+        "numpy": "2.3.5",
+        "occlusion": 0.04,
+        "pages_before_loss": 7,
+        "pillow": "13.0.0",
+        "repeat_cuts": true,
+        "schema": "shredfall-surrogate-v1",
+        "seed": 2028,
+        "size": 48,
+        "stress": false,
+        "surrogate": true,
+        "synthetic_only": false
+      },
+      "generation": {
+        "cpu_s": 0.230702,
+        "estimated_cpu_kwh_at_18w_per_active_core": 1.1535100000000001e-06,
+        "measured_host_package_j": null,
+        "peak_rss_kib": 91832,
+        "wall_s": 0.23240694699995856
+      },
+      "identical_to_exhaustive": true,
+      "input_sha256": "e0f9657c6805539e19e68ae71396c68cbcce07aabc496a81718483ac39560ab3",
+      "truth": {
+        "neighbors.npy": "93228876fcf2a5ac99af7b10acd1a561a3042540ffe8327a9be088081ac6564b",
+        "truth.npy": "fa440237356a35444cd02a0055f5a31569603d6a14aae6df91f26162d1624726"
+      },
+      "variants": {
+        "dense": {
+          "files": {
+            "joins.npy": "b003fd4858e999bb361f21409c217187f83fcff28d816c463c32749fb062f1e4",
+            "placements.npy": "4aadfd00d0507ce3c3c0d3cb31eed153577eb4e39bd7aabbc39dc05faefe9f00"
+          },
+          "solve": {
+            "cpu_s": 0.08610999999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.3055e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.08634462199995596
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 46325,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008634040000288223,
+            "manifest_sha256": "6cd8e1190d471e2b9081963981931908b0a9267636c6fc61d53bdb4de2bcccdd",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 132
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9424460431654677,
+              "joined_fragments": 100,
+              "missed_joins": 8,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 139,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "6cd8e1190d471e2b9081963981931908b0a9267636c6fc61d53bdb4de2bcccdd",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.11445899999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.72295e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26048,
+            "wall_s": 0.1146849489999795
+          }
+        },
+        "duplex": {
+          "files": {
+            "joins.npy": "f28a4c40959d4300021f54684952d1b4372e93725e8f60e4409fda91c2a5e06a",
+            "placements.npy": "4aadfd00d0507ce3c3c0d3cb31eed153577eb4e39bd7aabbc39dc05faefe9f00"
+          },
+          "solve": {
+            "cpu_s": 0.088176,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.4088e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08837751799990201
+          },
+          "solver": {
+            "accepted": 125,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008729589999347809,
+            "manifest_sha256": "92c62ab93060d43b2026328b64efcab49eac32cca7386c217250db3a9107d496",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 126
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 125,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 125,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.8992805755395683,
+              "joined_fragments": 100,
+              "missed_joins": 14,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 125,
+              "true_joins": 139,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "92c62ab93060d43b2026328b64efcab49eac32cca7386c217250db3a9107d496",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.086391,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.31955e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.08659022799997729
+          }
+        },
+        "exact": {
+          "files": {
+            "joins.npy": "73da01e26f24edcbeed2dffd77334f9b90f988598099227d97fc5eb781b546d8",
+            "placements.npy": "4aadfd00d0507ce3c3c0d3cb31eed153577eb4e39bd7aabbc39dc05faefe9f00"
+          },
+          "solve": {
+            "cpu_s": 0.07622,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.8109999999999994e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23064,
+            "wall_s": 0.07648988300002202
+          },
+          "solver": {
+            "accepted": 130,
+            "capacity_rejections": 0,
+            "comparisons": 242,
+            "compatible_pairs": 242,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0007325260000925482,
+            "manifest_sha256": "6713b0292eb67759b6f2bd5dda0dfe8490c8fe09ebae03093c4f32f69333324d",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 131
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 130,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 130,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.935251798561151,
+              "joined_fragments": 100,
+              "missed_joins": 9,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 130,
+              "true_joins": 139,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "6713b0292eb67759b6f2bd5dda0dfe8490c8fe09ebae03093c4f32f69333324d",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.119835,
+            "estimated_cpu_kwh_at_18w_per_active_core": 5.99175e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.12005161799993402
+          }
+        },
+        "fused": {
+          "files": {
+            "joins.npy": "b003fd4858e999bb361f21409c217187f83fcff28d816c463c32749fb062f1e4",
+            "placements.npy": "4aadfd00d0507ce3c3c0d3cb31eed153577eb4e39bd7aabbc39dc05faefe9f00"
+          },
+          "solve": {
+            "cpu_s": 0.082376,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.1188e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23052,
+            "wall_s": 0.08272144699992623
+          },
+          "solver": {
+            "accepted": 131,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0007938300000205345,
+            "manifest_sha256": "7f4617f641519693f61bc9f23fbee4dd3d1262fa38bbc481f76c5c869422a578",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 132
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 131,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 131,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.9424460431654677,
+              "joined_fragments": 100,
+              "missed_joins": 8,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 131,
+              "true_joins": 139,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "7f4617f641519693f61bc9f23fbee4dd3d1262fa38bbc481f76c5c869422a578",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.093995,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.69975e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.094195533000061
+          }
+        },
+        "geometry": {
+          "files": {
+            "joins.npy": "041be672635b6420cd230c60e6e3cdcb172fc494ae4f3afcb4ed5d42d2be89b0",
+            "placements.npy": "7d508887f7fb4f41c8e4ab277cf080c492ff2c45ef191339dde6268a370d40f9"
+          },
+          "solve": {
+            "cpu_s": 0.075834,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.7916999999999997e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.07604094400005579
+          },
+          "solver": {
+            "accepted": 24,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0005706120000468218,
+            "manifest_sha256": "22975e4c173f189080589ce0816a9cda693c3cfc7695c3a45a83e02477bc114a",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 24
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 24,
+              "complete_pages": 1,
+              "component_purity": 0.98,
+              "components": 81,
+              "conflicted_pages": 2,
+              "correct_joins": 23,
+              "false_joins": 1,
+              "implied_join_recall": 0.17266187050359713,
+              "join_precision": 0.9583333333333334,
+              "join_recall": 0.16546762589928057,
+              "joined_fragments": 23,
+              "missed_joins": 116,
+              "mixed_components": 1,
+              "pages": 7,
+              "partial_pages": 4,
+              "placement_precision": 0.941747572815534,
+              "placement_recall": 0.14499252615844543,
+              "review_components": 81,
+              "review_joins": 24,
+              "true_joins": 139,
+              "unplaced_fragments": 77
+            },
+            "manifest_sha256": "22975e4c173f189080589ce0816a9cda693c3cfc7695c3a45a83e02477bc114a",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.08756699999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.378349999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26044,
+            "wall_s": 0.08806520699999965
+          }
+        },
+        "pairs": {
+          "files": {
+            "joins.npy": "04b102cfb271b96a3ede06bc1814e02c16e58fd80abb54420cd5453d2fab7b5e",
+            "placements.npy": "1449ad196cc7beb1da57b0a5d60368ab28f198b2bac544d786b27e020eb213f2"
+          },
+          "solve": {
+            "cpu_s": 0.081691,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.0845499999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23060,
+            "wall_s": 0.08195517000001473
+          },
+          "solver": {
+            "accepted": 41,
+            "capacity_rejections": 91,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0007071480000604424,
+            "manifest_sha256": "051e8b861f8289a50f7d1c879ff68c08c78cad60366909fb29dcea43eb034d43",
+            "overlap_rejections": 0,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 132
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": false,
+            "grade": {
+              "accepted_joins": 41,
+              "complete_pages": 0,
+              "component_purity": 1.0,
+              "components": 59,
+              "conflicted_pages": 0,
+              "correct_joins": 41,
+              "false_joins": 0,
+              "implied_join_recall": 0.2949640287769784,
+              "join_precision": 1.0,
+              "join_recall": 0.2949640287769784,
+              "joined_fragments": 82,
+              "missed_joins": 98,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 7,
+              "placement_precision": 1.0,
+              "placement_recall": 0.061285500747384154,
+              "review_components": 59,
+              "review_joins": 41,
+              "true_joins": 139,
+              "unplaced_fragments": 18
+            },
+            "manifest_sha256": "051e8b861f8289a50f7d1c879ff68c08c78cad60366909fb29dcea43eb034d43",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.085822,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.2910999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26040,
+            "wall_s": 0.08603649700000915
+          }
+        },
+        "recto": {
+          "files": {
+            "joins.npy": "33082315a8ea17ab01caad76de6331f9db0be50c0a7aa4a489a5b1d0844c9f5b",
+            "placements.npy": "4aadfd00d0507ce3c3c0d3cb31eed153577eb4e39bd7aabbc39dc05faefe9f00"
+          },
+          "solve": {
+            "cpu_s": 0.074963,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.74815e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23056,
+            "wall_s": 0.07529048100002456
+          },
+          "solver": {
+            "accepted": 120,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0008343100000729464,
+            "manifest_sha256": "5612c1be5875199844cade672831a4f6d6918f1c3449122b3b585be28c2a5f1b",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 121
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 120,
+              "complete_pages": 7,
+              "component_purity": 1.0,
+              "components": 7,
+              "conflicted_pages": 0,
+              "correct_joins": 120,
+              "false_joins": 0,
+              "implied_join_recall": 1.0,
+              "join_precision": 1.0,
+              "join_recall": 0.8633093525179856,
+              "joined_fragments": 100,
+              "missed_joins": 19,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 0,
+              "placement_precision": 1.0,
+              "placement_recall": 1.0,
+              "review_components": 7,
+              "review_joins": 120,
+              "true_joins": 139,
+              "unplaced_fragments": 0
+            },
+            "manifest_sha256": "5612c1be5875199844cade672831a4f6d6918f1c3449122b3b585be28c2a5f1b",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.092226,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.6113000000000005e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26052,
+            "wall_s": 0.09243932000003952
+          }
+        },
+        "texture": {
+          "files": {
+            "joins.npy": "8a3b142c6ea3beba4b216937e9a0969bb3ea03067568484e1f6d8aafabecb12f",
+            "placements.npy": "2033988557f37bb02e1dd51cda2130f82c83e7b2a22cee66c792a8cd47f0f84d"
+          },
+          "solve": {
+            "cpu_s": 0.07636599999999999,
+            "estimated_cpu_kwh_at_18w_per_active_core": 3.818299999999999e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 23048,
+            "wall_s": 0.0765918120000606
+          },
+          "solver": {
+            "accepted": 120,
+            "capacity_rejections": 0,
+            "comparisons": 249,
+            "compatible_pairs": 249,
+            "cycle_conflicts": 0,
+            "fragments": 100,
+            "indexed_sides": 306,
+            "kernel_s": 0.0007732279999572711,
+            "manifest_sha256": "9a463a2e5d5d6a13b72e42207752416af1d9b6a2313d1ab899e14f7c2ae2416d",
+            "overlap_rejections": 1,
+            "saturated_buckets": 0,
+            "saturated_sides": 0,
+            "sparse_arcs": 121
+          },
+          "verification": {
+            "fragments": 100,
+            "gate_passed": true,
+            "grade": {
+              "accepted_joins": 120,
+              "complete_pages": 5,
+              "component_purity": 1.0,
+              "components": 9,
+              "conflicted_pages": 0,
+              "correct_joins": 120,
+              "false_joins": 0,
+              "implied_join_recall": 0.9640287769784173,
+              "join_precision": 1.0,
+              "join_recall": 0.8633093525179856,
+              "joined_fragments": 99,
+              "missed_joins": 19,
+              "mixed_components": 0,
+              "pages": 7,
+              "partial_pages": 2,
+              "placement_precision": 1.0,
+              "placement_recall": 0.9372197309417041,
+              "review_components": 9,
+              "review_joins": 120,
+              "true_joins": 139,
+              "unplaced_fragments": 1
+            },
+            "manifest_sha256": "9a463a2e5d5d6a13b72e42207752416af1d9b6a2313d1ab899e14f7c2ae2416d",
+            "pinned": true,
+            "verified": true
+          },
+          "verify": {
+            "cpu_s": 0.091154,
+            "estimated_cpu_kwh_at_18w_per_active_core": 4.5576999999999996e-07,
+            "measured_host_package_j": null,
+            "peak_rss_kib": 26048,
+            "wall_s": 0.09140917399997761
+          }
+        }
+      }
+    }
+  }
+}

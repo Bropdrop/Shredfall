@@ -1,0 +1,162 @@
+{
+  "note": "Simulated tears only. A manuscript crop is reused. All versos are synthetic.",
+  "runs": [
+    {
+      "count": 100,
+      "cross_stratum_joins": 0,
+      "manuscript_crop_recto": {
+        "accepted_incident_joins": 19,
+        "all_observed_pieces_assembled": 1,
+        "all_slots_present_and_assembled": 0,
+        "correct_joins": 19,
+        "false_incident_joins": 0,
+        "fragments": 14,
+        "join_precision": 1.0,
+        "join_recall": 1.0,
+        "observed_pages": 1,
+        "true_joins": 19,
+        "unplaced_fragments": 0
+      },
+      "report_sha256": "014e7afd42fc2220a64c2a30af6ab6b1fa5be5585cfa90c4407d80b587d8edee",
+      "synthetic_recto": {
+        "accepted_incident_joins": 112,
+        "all_observed_pieces_assembled": 6,
+        "all_slots_present_and_assembled": 1,
+        "correct_joins": 112,
+        "false_incident_joins": 0,
+        "fragments": 86,
+        "join_precision": 1.0,
+        "join_recall": 0.9824561403508771,
+        "observed_pages": 6,
+        "true_joins": 114,
+        "unplaced_fragments": 0
+      }
+    },
+    {
+      "count": 1000,
+      "cross_stratum_joins": 0,
+      "manuscript_crop_recto": {
+        "accepted_incident_joins": 184,
+        "all_observed_pieces_assembled": 9,
+        "all_slots_present_and_assembled": 4,
+        "correct_joins": 184,
+        "false_incident_joins": 0,
+        "fragments": 133,
+        "join_precision": 1.0,
+        "join_recall": 0.983957219251337,
+        "observed_pages": 9,
+        "true_joins": 187,
+        "unplaced_fragments": 0
+      },
+      "report_sha256": "e5733a6082e47d2fa00772bbe7c8a2d4b96e3f2f288b51151988a6ecb88486ff",
+      "synthetic_recto": {
+        "accepted_incident_joins": 1191,
+        "all_observed_pieces_assembled": 58,
+        "all_slots_present_and_assembled": 22,
+        "correct_joins": 1191,
+        "false_incident_joins": 0,
+        "fragments": 867,
+        "join_precision": 1.0,
+        "join_recall": 0.9786359901396877,
+        "observed_pages": 58,
+        "true_joins": 1217,
+        "unplaced_fragments": 0
+      }
+    },
+    {
+      "count": 10000,
+      "cross_stratum_joins": 0,
+      "manuscript_crop_recto": {
+        "accepted_incident_joins": 1690,
+        "all_observed_pieces_assembled": 80,
+        "all_slots_present_and_assembled": 25,
+        "correct_joins": 1690,
+        "false_incident_joins": 0,
+        "fragments": 1243,
+        "join_precision": 1.0,
+        "join_recall": 0.9808473592571096,
+        "observed_pages": 84,
+        "true_joins": 1723,
+        "unplaced_fragments": 3
+      },
+      "report_sha256": "db2fe9ff80f9a568c2bf67a5d981e98855bddceb20f6b7f9ff20558c31c371f1",
+      "synthetic_recto": {
+        "accepted_incident_joins": 11914,
+        "all_observed_pieces_assembled": 555,
+        "all_slots_present_and_assembled": 170,
+        "correct_joins": 11914,
+        "false_incident_joins": 0,
+        "fragments": 8757,
+        "join_precision": 1.0,
+        "join_recall": 0.9785626283367557,
+        "observed_pages": 588,
+        "true_joins": 12175,
+        "unplaced_fragments": 26
+      }
+    },
+    {
+      "count": 100000,
+      "cross_stratum_joins": 0,
+      "manuscript_crop_recto": {
+        "accepted_incident_joins": 17055,
+        "all_observed_pieces_assembled": 804,
+        "all_slots_present_and_assembled": 258,
+        "correct_joins": 17055,
+        "false_incident_joins": 0,
+        "fragments": 12487,
+        "join_precision": 1.0,
+        "join_recall": 0.9783169850283944,
+        "observed_pages": 840,
+        "true_joins": 17433,
+        "unplaced_fragments": 32
+      },
+      "report_sha256": "17a2aadea3f3f6fdd4c0d9dec8a3a0772b3bfab2d95fc761cb7ab0630ea135f2",
+      "synthetic_recto": {
+        "accepted_incident_joins": 119582,
+        "all_observed_pieces_assembled": 5633,
+        "all_slots_present_and_assembled": 1859,
+        "correct_joins": 119582,
+        "false_incident_joins": 0,
+        "fragments": 87513,
+        "join_precision": 1.0,
+        "join_recall": 0.9794978908137772,
+        "observed_pages": 5880,
+        "true_joins": 122085,
+        "unplaced_fragments": 204
+      }
+    },
+    {
+      "count": 1000000,
+      "cross_stratum_joins": 0,
+      "manuscript_crop_recto": {
+        "accepted_incident_joins": 170709,
+        "all_observed_pieces_assembled": 8037,
+        "all_slots_present_and_assembled": 2677,
+        "correct_joins": 170709,
+        "false_incident_joins": 0,
+        "fragments": 124943,
+        "join_precision": 1.0,
+        "join_recall": 0.9799654418222837,
+        "observed_pages": 8401,
+        "true_joins": 174199,
+        "unplaced_fragments": 307
+      },
+      "report_sha256": "67b40667ea2b4b6783877ca3afce4c57bcd8d5c7e7af1e8ab53ae6deb1841de6",
+      "synthetic_recto": {
+        "accepted_incident_joins": 1195780,
+        "all_observed_pieces_assembled": 56350,
+        "all_slots_present_and_assembled": 18437,
+        "correct_joins": 1195780,
+        "false_incident_joins": 0,
+        "fragments": 875057,
+        "join_precision": 1.0,
+        "join_recall": 0.9794250143336882,
+        "observed_pages": 58803,
+        "true_joins": 1220900,
+        "unplaced_fragments": 2003
+      }
+    }
+  ],
+  "script_sha256": "30a9d39d94def809ee6202162d58eecab93913de561a0b0191a996f82e18eb13",
+  "surrogate": true
+}
